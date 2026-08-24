@@ -1,0 +1,82 @@
+{
+  "schema_version": "2.0",
+  "build_id": "bsb30120-supplementary-2026-08-25-v2",
+  "activity_count": 7,
+  "fictional_context": "Harbourview Business Centre",
+  "assessment_neutral": true,
+  "activities": [
+    {
+      "task_id": 1,
+      "title": "Digital workbench decisions",
+      "mechanic": "decision-grid",
+      "route": "activities.html#task-1",
+      "stored_locally": true,
+      "printable": true
+    },
+    {
+      "task_id": 2,
+      "title": "Hazard-to-control clinic",
+      "mechanic": "control-ladder",
+      "route": "activities.html#task-2",
+      "stored_locally": true,
+      "printable": true
+    },
+    {
+      "task_id": 3,
+      "title": "Communication channel triage",
+      "mechanic": "channel-triage",
+      "route": "activities.html#task-3",
+      "stored_locally": true,
+      "printable": true
+    },
+    {
+      "task_id": 4,
+      "title": "Wellbeing conversation planner",
+      "mechanic": "conversation-planner",
+      "route": "activities.html#task-4",
+      "stored_locally": true,
+      "printable": true
+    },
+    {
+      "task_id": 5,
+      "title": "Priority matrix and document audit",
+      "mechanic": "priority-audit",
+      "route": "activities.html#task-5",
+      "stored_locally": true,
+      "printable": true
+    },
+    {
+      "task_id": 6,
+      "title": "Sustainability and inclusion audit",
+      "mechanic": "sustainability-audit",
+      "route": "activities.html#task-6",
+      "stored_locally": true,
+      "printable": true
+    },
+    {
+      "task_id": 7,
+      "title": "Decision matrix and resource forecast",
+      "mechanic": "decision-matrix",
+      "route": "activities.html#task-7",
+      "stored_locally": true,
+      "printable": true
+    }
+  ],
+  "network_alignment_upgraded_at": "2026-08-24T19:43:58.858Z",
+  "release_state": {
+    "local_preparation": "complete",
+    "repository": "stevencowell/BSB30120-Business-Services",
+    "branch": "main",
+    "pages_source": "main:/",
+    "live_url": "https://stevencowell.github.io/BSB30120-Business-Services/",
+    "committed": false,
+    "pushed": false,
+    "deployed": false,
+    "classroom_posted": false,
+    "live_verified": false,
+    "public_release_authority": true,
+    "public_release_authority_date": "2026-08-25",
+    "authority_source": "Steve's explicit instruction in this task",
+    "state": "NETWORK_ALIGNED_ACCEPTANCE_CANDIDATE"
+  }
+}

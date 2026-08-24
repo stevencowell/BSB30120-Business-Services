@@ -1,0 +1,374 @@
+{
+  "schema_version": "2.0",
+  "build_id": "bsb30120-supplementary-2026-08-25-v2",
+  "generated_at": "2026-08-24T19:43:58.858Z",
+  "state": "30_COMPLETE_FORMATIVE_EVIDENCE_BUILDERS",
+  "totals": {
+    "tasks": 7,
+    "modules": 30,
+    "answer_specific_knowledge_checks": 60,
+    "evidence_builders": 30,
+    "quality_checks": 90
+  },
+  "storage_compatibility": {
+    "namespace": "bsb30120-supplementary:v1",
+    "schema": 1,
+    "legacy_capstone_import": true
+  },
+  "assessment_boundary": "Formative learning evidence only; not a formal submission, assessor observation, sufficiency decision or competency result.",
+  "evidence_process": [
+    {
+      "stage": "Context",
+      "prompt_job": "Name the supplied or teacher-authorised context without private records."
+    },
+    {
+      "stage": "Decision",
+      "prompt_job": "State the decision, action, observation or evidence selected."
+    },
+    {
+      "stage": "Reasoning",
+      "prompt_job": "Justify the choice using the module concept and a workplace consequence."
+    },
+    {
+      "stage": "Result and next step",
+      "prompt_job": "Record a result or feedback check and one specific improvement."
+    }
+  ],
+  "quality_checks": [
+    "own reasoning or observation",
+    "specific workplace reason, result or consequence",
+    "no invented procedure, assessor observation or competency result"
+  ],
+  "modules": [
+    {
+      "task_id": 1,
+      "module_id": 1,
+      "title": "Purpose, audience and software choice",
+      "lesson_route": "lesson.html?task=1&module=1",
+      "knowledge_checks": 2,
+      "evidence_prompt": "A team needs to collect attendance data, identify a trend and brief a supervisor. Recommend a two-application workflow. Explain what each application will do, how the handover will work and one requirement you would clarify before starting.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 1,
+      "module_id": 2,
+      "title": "Ergonomic and safe technology use",
+      "lesson_route": "lesson.html?task=1&module=2",
+      "knowledge_checks": 2,
+      "evidence_prompt": "Review a workstation you can see without photographing a person. Identify two features that support safe work and two changes that could reduce strain or error. Explain how you would report any equipment fault under a teacher-approved local procedure.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 1,
+      "module_id": 3,
+      "title": "Accurate data and file control",
+      "lesson_route": "lesson.html?task=1&module=3",
+      "knowledge_checks": 2,
+      "evidence_prompt": "Design a file-control routine for a small team producing a monthly report. Include source checking, draft naming, shared storage, finalisation and one response to a routine software problem.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 1,
+      "module_id": 4,
+      "title": "Digital workplace communication",
+      "lesson_route": "lesson.html?task=1&module=4",
+      "knowledge_checks": 2,
+      "evidence_prompt": "Choose a digital channel for a routine team update and another for a sensitive or urgent issue. Justify both choices and write a five-line message for one of them that makes purpose, action and deadline clear without oversharing.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 2,
+      "module_id": 1,
+      "title": "WHS roles and consultation",
+      "lesson_route": "lesson.html?task=2&module=1",
+      "knowledge_checks": 2,
+      "evidence_prompt": "A team is changing the location of equipment used by several workers. Describe who should be consulted, two questions worth asking, how the outcome should be recorded and one follow-up check.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 2,
+      "module_id": 2,
+      "title": "Hazards, risks and controls",
+      "lesson_route": "lesson.html?task=2&module=2",
+      "knowledge_checks": 2,
+      "evidence_prompt": "Describe one ordinary office hazard without using a person’s name. Separate the hazard, exposure and possible harm, then compare one weaker and one stronger control. State how effectiveness could be checked.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 2,
+      "module_id": 3,
+      "title": "Incidents, emergencies and records",
+      "lesson_route": "lesson.html?task=2&module=3",
+      "knowledge_checks": 2,
+      "evidence_prompt": "Write a short, factual debrief entry for a fictional office drill where communication was unclear. Include observation, immediate action, notification, one improvement and how it would be reviewed. Do not invent local emergency instructions.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 2,
+      "module_id": 4,
+      "title": "Secure workplace information",
+      "lesson_route": "lesson.html?task=2&module=4",
+      "knowledge_checks": 2,
+      "evidence_prompt": "Create a five-step information-handling routine for a fictional office record from receipt to authorised disposal. Include validity, naming, storage, access and one improvement feedback point.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 3,
+      "module_id": 1,
+      "title": "Business context, roles and responsibilities",
+      "lesson_route": "lesson.html?task=3&module=1",
+      "knowledge_checks": 2,
+      "evidence_prompt": "Choose a routine business task and map the organisational documents, role boundaries and support people that shape it. Explain one issue you would handle yourself and one you would escalate.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 3,
+      "module_id": 2,
+      "title": "Plan workplace communication",
+      "lesson_route": "lesson.html?task=3&module=2",
+      "knowledge_checks": 2,
+      "evidence_prompt": "Plan a conversation about a changed workplace deadline. State the purpose, audience, method, three key points, one clarifying question and how you would create a useful record afterwards.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 3,
+      "module_id": 3,
+      "title": "Inclusive communication and barriers",
+      "lesson_route": "lesson.html?task=3&module=3",
+      "knowledge_checks": 2,
+      "evidence_prompt": "A team briefing uses rapid speech, unexplained acronyms and a crowded slide. Identify three barriers, propose respectful adjustments and write one question you would ask participants before assuming what they need.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 3,
+      "module_id": 4,
+      "title": "Teamwork, workload and routine problems",
+      "lesson_route": "lesson.html?task=3&module=4",
+      "knowledge_checks": 2,
+      "evidence_prompt": "You have four tasks: one blocks a colleague, one is urgent but low impact, one is important next week and one lacks information. Set an order, justify it and state what you would communicate or escalate.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 4,
+      "module_id": 1,
+      "title": "Wellbeing factors and early signs",
+      "lesson_route": "lesson.html?task=4&module=1",
+      "knowledge_checks": 2,
+      "evidence_prompt": "Analyse a fictional week where a worker faces unclear priorities, constant interruptions and reduced concentration. Identify positive and negative factors, two early signs and a three-part response that protects privacy.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 4,
+      "module_id": 2,
+      "title": "Communication styles and methods",
+      "lesson_route": "lesson.html?task=4&module=2",
+      "knowledge_checks": 2,
+      "evidence_prompt": "Rewrite an aggressive statement about workload as an assertive message. Then justify whether you would communicate it verbally, in writing or through a formal process.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 4,
+      "module_id": 3,
+      "title": "Workplace wellbeing resources",
+      "lesson_route": "lesson.html?task=4&module=3",
+      "knowledge_checks": 2,
+      "evidence_prompt": "Compare one informal and two formal supports for a fictional worker. For each, explain the help it may offer, one limitation and how the worker would verify the current access route.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 4,
+      "module_id": 4,
+      "title": "Plan and review a supervisor conversation",
+      "lesson_route": "lesson.html?task=4&module=4",
+      "knowledge_checks": 2,
+      "evidence_prompt": "Prepare a fresh, non-assessment conversation plan about unclear priorities. Include the factor, impact, desired outcome, method, assertive opening, two questions, response to disagreement and review point.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 5,
+      "module_id": 1,
+      "title": "Goals, KPIs and priorities",
+      "lesson_route": "lesson.html?task=5&module=1",
+      "knowledge_checks": 2,
+      "evidence_prompt": "Rank five fictional office tasks using deadline, importance, dependency, risk and effort. Explain your top two choices and identify one conflict that needs supervisor confirmation.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 5,
+      "module_id": 2,
+      "title": "Digital work plans and contingencies",
+      "lesson_route": "lesson.html?task=5&module=2",
+      "knowledge_checks": 2,
+      "evidence_prompt": "Create a compact work plan for producing a two-page business update. Include five actions, one dependency, one milestone, two resources, one risk and a contingency with a notification point.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 5,
+      "module_id": 3,
+      "title": "Performance, feedback and development",
+      "lesson_route": "lesson.html?task=5&module=3",
+      "knowledge_checks": 2,
+      "evidence_prompt": "A fictional worker submits an attractive document that is late and contains two source errors. Write a feedback request, identify two likely causes worth checking and propose one development action with a review measure.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 5,
+      "module_id": 4,
+      "title": "Document purpose, layout and style",
+      "lesson_route": "lesson.html?task=5&module=4",
+      "knowledge_checks": 2,
+      "evidence_prompt": "Sketch in words the hierarchy for a one-page workplace guide. Name the title, three sections, reading order, two style choices and one accessibility check. Explain how each choice supports the reader.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 5,
+      "module_id": 5,
+      "title": "Produce, proofread, store and present",
+      "lesson_route": "lesson.html?task=5&module=5",
+      "knowledge_checks": 2,
+      "evidence_prompt": "Design a finalisation checklist for a two-page business document. Include source accuracy, task requirements, language, design, accessibility, output testing, naming, storage and authorised distribution.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 6,
+      "module_id": 1,
+      "title": "Sustainability foundations",
+      "lesson_route": "lesson.html?task=6&module=1",
+      "knowledge_checks": 2,
+      "evidence_prompt": "Analyse a fictional office purchase using environmental, economic and social considerations. Identify one trade-off, one fact you need and the person or process that would authorise the decision.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 6,
+      "module_id": 2,
+      "title": "Measure resource use and inefficiency",
+      "lesson_route": "lesson.html?task=6&module=2",
+      "knowledge_checks": 2,
+      "evidence_prompt": "Design a six-week baseline for one office resource. Define the measure, unit, source, collection frequency, data-quality check, privacy boundary and chart you would use.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 6,
+      "module_id": 3,
+      "title": "Improvement proposals and reporting",
+      "lesson_route": "lesson.html?task=6&module=3",
+      "knowledge_checks": 2,
+      "evidence_prompt": "Write a one-paragraph proposal for a small office sustainability pilot. Include baseline evidence, action, affected people, approval, one risk, two success measures and review date.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 6,
+      "module_id": 4,
+      "title": "Inclusive work practices",
+      "lesson_route": "lesson.html?task=6&module=4",
+      "knowledge_checks": 2,
+      "evidence_prompt": "Audit a fictional team meeting for inclusion. Identify four possible barriers and propose changes to preparation, participation, materials and follow-up. Mark which change needs formal authorisation.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 6,
+      "module_id": 5,
+      "title": "Accessible electronic presentations",
+      "lesson_route": "lesson.html?task=6&module=5",
+      "knowledge_checks": 2,
+      "evidence_prompt": "Storyboard six slides for an accessible workplace briefing: purpose, pathway, three taught ideas and next action. State the visual job, accessibility support and delivery check for each.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 7,
+      "module_id": 1,
+      "title": "Define the problem and consult stakeholders",
+      "lesson_route": "lesson.html?task=7&module=1",
+      "knowledge_checks": 2,
+      "evidence_prompt": "Write a neutral statement for a fictional workplace problem, then create six stakeholder questions: two open, two clarifying and two evidence-seeking. Identify one boundary the team cannot decide alone.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 7,
+      "module_id": 2,
+      "title": "Generate and evaluate solutions",
+      "lesson_route": "lesson.html?task=7&module=2",
+      "knowledge_checks": 2,
+      "evidence_prompt": "For a fictional communication-delay problem, generate three solutions and five weighted criteria. Score the options, explain one uncertain score and state what evidence or pilot would improve confidence.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 7,
+      "module_id": 3,
+      "title": "Present, challenge and review a solution",
+      "lesson_route": "lesson.html?task=7&module=3",
+      "knowledge_checks": 2,
+      "evidence_prompt": "Prepare a two-minute recommendation for a fictional office problem. Include evidence, options, criteria, chosen solution, one risk, implementation condition and review measure. Add a response to one challenging question.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    },
+    {
+      "task_id": 7,
+      "module_id": 4,
+      "title": "Forecast and monitor business resources",
+      "lesson_route": "lesson.html?task=7&module=4",
+      "knowledge_checks": 2,
+      "evidence_prompt": "Forecast one consumable for four fictional office events. Show assumptions, existing stock, expected use, safety margin and lead time. Compare two suppliers using four criteria and explain how issue and return records will be monitored.",
+      "stages": 4,
+      "auto_save": true,
+      "learning_record": true
+    }
+  ]
+}

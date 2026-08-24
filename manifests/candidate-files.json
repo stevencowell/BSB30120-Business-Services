@@ -1,0 +1,528 @@
+{
+  "schema_version": "2.0",
+  "build_id": "bsb30120-supplementary-2026-08-25-v2",
+  "generated_at": "2026-08-24T19:43:58.858Z",
+  "payload_definition": "Every public candidate file outside manifests/. Audit and release ledgers may change without changing this payload identity.",
+  "payload_file_count": 103,
+  "payload_total_bytes": 126708243,
+  "payload_sha256": "4ca190081ba6218d0ebee99048a0afbc8019df997e6cdfe3cb6d658a23634faa",
+  "digest_algorithm": "SHA-256 over sorted lines of path, NUL, bytes, NUL and file SHA-256",
+  "public_inspect_artifacts": 0,
+  "files": [
+    {
+      "path": ".nojekyll",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "activities.html",
+      "bytes": 987,
+      "sha256": "bff6114b65a431fe421087200e08def60d7d7e2c19e1044f3424905011b0876c"
+    },
+    {
+      "path": "assets/css/site.css",
+      "bytes": 24344,
+      "sha256": "e3cb5b4bb6746933f965e5969b12031f191839451da1fc54a61d4d0dbe8072c0"
+    },
+    {
+      "path": "assets/images/favicon.svg",
+      "bytes": 286,
+      "sha256": "9e7b7803c2235149a2aa43e19970c634bdc7219002f62661535227f952393a1a"
+    },
+    {
+      "path": "assets/images/t1-data-file-control.png",
+      "bytes": 2042488,
+      "sha256": "d360a3482e3eba6823a6940e556f545d9c648d3ee5182d043de36274f0458e5b"
+    },
+    {
+      "path": "assets/images/t1-digital-communication.png",
+      "bytes": 2066228,
+      "sha256": "be18c6a2e535ff59ec3f82fe1651a141f8f5ab5418b342d35ec1da82ac16dbf7"
+    },
+    {
+      "path": "assets/images/t1-ergonomic-workstation.png",
+      "bytes": 2017290,
+      "sha256": "e06f78d2851284d8d6650d8be17dee9d004422384e17fea2c91b9ef36d342367"
+    },
+    {
+      "path": "assets/images/t1-purpose-software.png",
+      "bytes": 1769606,
+      "sha256": "60a6b7977bb55bfbb00d7a8a831f3cad4433e6f45c33f371bb454a0811555d0c"
+    },
+    {
+      "path": "assets/images/t2-hazards-risks-controls.png",
+      "bytes": 2326675,
+      "sha256": "d14a2b882f4fdfc5f4a34b2b219ef989c7f6e7a1b1f43b055d4b48c69e449ca6"
+    },
+    {
+      "path": "assets/images/t2-incidents-emergencies.png",
+      "bytes": 2072481,
+      "sha256": "51715762efba7c77bf0429e57bd952b623cabd45696431ab8e695256579b537d"
+    },
+    {
+      "path": "assets/images/t2-secure-information.png",
+      "bytes": 2028194,
+      "sha256": "78a02f6daa8d7a4a4123ec3afddca29f55eda90a4875ba538d1361bb5738f6a2"
+    },
+    {
+      "path": "assets/images/t2-whs-consultation.png",
+      "bytes": 1985112,
+      "sha256": "9aa002cab0b579b71fe151d68ee583f34720fe87f552463578a07a087b542588"
+    },
+    {
+      "path": "assets/images/t3-business-context.png",
+      "bytes": 2094396,
+      "sha256": "81e4e252778fe562f0b41b1136ba71915ce99e3a2c1fd6a7173eb2000dbc0984"
+    },
+    {
+      "path": "assets/images/t3-inclusive-communication.png",
+      "bytes": 2001949,
+      "sha256": "ccec0e7c0cb43f359c58954f5cdc7b46adb8e9e8451076505af1f01aeb14d64b"
+    },
+    {
+      "path": "assets/images/t3-plan-communication.png",
+      "bytes": 1909219,
+      "sha256": "2678018176e037af76800daaf525b97fceda086aeda36dfddd0e5ee65b689d58"
+    },
+    {
+      "path": "assets/images/t3-teamwork-workload.png",
+      "bytes": 2446862,
+      "sha256": "ba044cc415bbc945b4bd70c8dcc87af1b777229c2ca8662d2040eb64ab683908"
+    },
+    {
+      "path": "assets/images/t4-communication-styles.png",
+      "bytes": 2366415,
+      "sha256": "d57b9a028d67596ed704d60289545094ddcb9fabc4e6855f13b60cf1f2e00d4b"
+    },
+    {
+      "path": "assets/images/t4-supervisor-conversation.png",
+      "bytes": 2012303,
+      "sha256": "b0e6d161f515968143f5a0cfeaaae252cb89b6760f9876a3f9037b9fa1bb55c5"
+    },
+    {
+      "path": "assets/images/t4-wellbeing-factors.png",
+      "bytes": 1929935,
+      "sha256": "065328e81c468eabfb701091beb1043f31ce5e507cd872386421ef4344d49ab2"
+    },
+    {
+      "path": "assets/images/t4-wellbeing-resources.png",
+      "bytes": 2137840,
+      "sha256": "c658c31cb18cec674ceac8ef6cc6a98639b7e57232cedad970bcf86104480d42"
+    },
+    {
+      "path": "assets/images/t5-document-design.png",
+      "bytes": 2231157,
+      "sha256": "622f8f94291f43b69085ab8e2cc6ddd2d86526f5b28dc4937487fbd0b411e33b"
+    },
+    {
+      "path": "assets/images/t5-goals-priorities.png",
+      "bytes": 2669970,
+      "sha256": "fd25d2e3fd323ecc90a73ff1e0b7a654e0ee102ae505b35326b2633c52b5cfdf"
+    },
+    {
+      "path": "assets/images/t5-performance-feedback.png",
+      "bytes": 2415311,
+      "sha256": "1507833abf448471bf4566ad38e8503e55850d641bbacb0097f98c42c6e8b979"
+    },
+    {
+      "path": "assets/images/t5-proofread-store-present.png",
+      "bytes": 2161692,
+      "sha256": "369c3df198fdd976c33a5d008695dd3b326f43ed7a6efe68f775d7efb171db97"
+    },
+    {
+      "path": "assets/images/t5-work-plans.png",
+      "bytes": 2349659,
+      "sha256": "c414cc4c238413575fc5860b486cdf5004707f3cc1dd61cfd5a5d52e172183be"
+    },
+    {
+      "path": "assets/images/t6-accessible-presentations.png",
+      "bytes": 2308830,
+      "sha256": "bc6748e6e4de20e35c63f23d2e7a41b425655b3d7f25ca311d155f2d97d8ff69"
+    },
+    {
+      "path": "assets/images/t6-improvement-proposal.png",
+      "bytes": 2193614,
+      "sha256": "ee0690c52bc194e69ae2fab306264d07cc7d8d58d91e0cb813fbfd9c2130dc40"
+    },
+    {
+      "path": "assets/images/t6-inclusive-practice.png",
+      "bytes": 1995223,
+      "sha256": "fff31949e6b7a19263c61995ebb66b2a3d977b3563bffd8f8931e825a6377d2b"
+    },
+    {
+      "path": "assets/images/t6-resource-measurement.png",
+      "bytes": 1819455,
+      "sha256": "780c9cff010673bc134d045d740a975365625736b1b830bd13794cd7a1f9b454"
+    },
+    {
+      "path": "assets/images/t6-sustainability-foundations.png",
+      "bytes": 1843468,
+      "sha256": "e5c6cde8d60c80cb1d603a7eba34a9cb7fcdb27e046d4295a77e4f895903c93e"
+    },
+    {
+      "path": "assets/images/t7-business-resources.png",
+      "bytes": 2017471,
+      "sha256": "76841681da6d074780b5a69e40dd81be46180bf7db84cf20cb8598db5800f035"
+    },
+    {
+      "path": "assets/images/t7-define-problem.png",
+      "bytes": 1973134,
+      "sha256": "29130d11f7055d4c16c42475eee1461223db00afdc3857961630c264393134cf"
+    },
+    {
+      "path": "assets/images/t7-evaluate-solutions.png",
+      "bytes": 2121715,
+      "sha256": "1d1679108ee040a2124545c9acd585c2c40bb3cf4399a8b468e7d7153809e394"
+    },
+    {
+      "path": "assets/images/t7-present-review.png",
+      "bytes": 1864220,
+      "sha256": "be03cb6599592b38e285023e35aef7cb274fed02e1bec881b446b9ebb2d04a67"
+    },
+    {
+      "path": "assets/js/app.js",
+      "bytes": 77378,
+      "sha256": "7db79ffe6893260b0da8d58f9c20a03d5c76ab42f00892a8984a30f3a2591911"
+    },
+    {
+      "path": "assets/js/course-data.js",
+      "bytes": 134856,
+      "sha256": "15c57008fd5781fc50cad636c2f18f8609a27b7d7d62a3f9de03a78be2b5a9a8"
+    },
+    {
+      "path": "assets/js/media-data.js",
+      "bytes": 35994,
+      "sha256": "94e9843a721f5c2a0ad5c73fa08d6add55986ecf01ea80d1491ac63ada5185e2"
+    },
+    {
+      "path": "assets/video-thumbnails/0qMJG9YMhUk.jpg",
+      "bytes": 9453,
+      "sha256": "ad65fa84f76256b90540072bdf8da804a5efa6c702b0aa8815de48b78c892d02"
+    },
+    {
+      "path": "assets/video-thumbnails/0yru3l3kv_Y.jpg",
+      "bytes": 13657,
+      "sha256": "a0e1dccdca6388e8f867f462b17f3d7b3630ed85b2b3a4a6803ed033c9d2fc55"
+    },
+    {
+      "path": "assets/video-thumbnails/3LHyS3b_Q4A.jpg",
+      "bytes": 13829,
+      "sha256": "de69c31d0523b1f91c161693201155911f06aeca21f1660cace426f0d0df3234"
+    },
+    {
+      "path": "assets/video-thumbnails/82keUzZN5o0.jpg",
+      "bytes": 48601,
+      "sha256": "6aac667a88836655c9ae71f8d864ad380cf1f1231783fa021b2831a1f1076dcc"
+    },
+    {
+      "path": "assets/video-thumbnails/8jRfaM2l1iw.jpg",
+      "bytes": 21498,
+      "sha256": "02239d2b2f01d49d525b6038e9822c46e04c93c2cac401ccc4b09829d519cdbb"
+    },
+    {
+      "path": "assets/video-thumbnails/8RBqENzb9rM.jpg",
+      "bytes": 20055,
+      "sha256": "d128192f6dc9a0d873710606efca012daef9134475f1ec9d5c50d3fd90d51525"
+    },
+    {
+      "path": "assets/video-thumbnails/aF9iHaIR0yE.jpg",
+      "bytes": 22533,
+      "sha256": "69bd43337c06468eab61a6e024ad207a102ca5b0d11a6cfbe0503e96428d163a"
+    },
+    {
+      "path": "assets/video-thumbnails/ar6MfnGJbk0.jpg",
+      "bytes": 31122,
+      "sha256": "841af8e5318ffdb59269d2ff583643a71ab9c9524f154cdc2454402e0f16e57d"
+    },
+    {
+      "path": "assets/video-thumbnails/bBQOUOfXp_Q.jpg",
+      "bytes": 11878,
+      "sha256": "e394a6884c332860c171911656cdd1b979b3fe226cc95d9fe819b5dfc1fb28b5"
+    },
+    {
+      "path": "assets/video-thumbnails/Cl4xGDcmwEc.jpg",
+      "bytes": 7116,
+      "sha256": "c57152c8a7a469379b31ca0ad70b03c3a434b6364c940576dce14a9205504d6e"
+    },
+    {
+      "path": "assets/video-thumbnails/Gy5nJntmv5k.jpg",
+      "bytes": 5244,
+      "sha256": "54dd9fe2b688bb982674820cb1940b69dcce43f90b6487c069173a5414be25a6"
+    },
+    {
+      "path": "assets/video-thumbnails/Hy0xzbXiqPk.jpg",
+      "bytes": 25256,
+      "sha256": "a3393581bcd57bcc08e5a46eb440f618c2a37b486b401c5d9ba0552ffadf1a53"
+    },
+    {
+      "path": "assets/video-thumbnails/jwGQPWAihjQ.jpg",
+      "bytes": 15408,
+      "sha256": "e2cda6cffb76f68ef7b96f0cf5d02a7036cd7a3a38848f3ed4c091c7c3fdd0f4"
+    },
+    {
+      "path": "assets/video-thumbnails/KvZemqIqYC0.jpg",
+      "bytes": 14029,
+      "sha256": "aa4e008cd09e4138ad4568ea10c6ff94dfce4dd9f05fe3144b30dda865b962ea"
+    },
+    {
+      "path": "assets/video-thumbnails/O2DOQhG8D1A.jpg",
+      "bytes": 9820,
+      "sha256": "4758b7fc56c4d01babad6e5a7eaaf4a712844dc8f576a07bb656bf59b6b1737e"
+    },
+    {
+      "path": "assets/video-thumbnails/P3arDVj28zU.jpg",
+      "bytes": 23069,
+      "sha256": "90515095d58fe0155e515d382dab04afe22eacfbda57b3f604af730e0d377105"
+    },
+    {
+      "path": "assets/video-thumbnails/qQT7m98q6D0.jpg",
+      "bytes": 25821,
+      "sha256": "0e835ac565b5c499023a40a26edd7644e9637d51f2941f2d8ed1ed5cd09382df"
+    },
+    {
+      "path": "assets/video-thumbnails/QvNIarO0I4U.jpg",
+      "bytes": 22068,
+      "sha256": "3f2f7c3895e6943263bc65a664f1293a387b97fb98aff4496479b4b4b068bb1e"
+    },
+    {
+      "path": "assets/video-thumbnails/RcGkHrPSzDc.jpg",
+      "bytes": 28629,
+      "sha256": "242dfae9499d3df0f6ffae2ab288d0281ab1c86b2c60fd89d64c56b911ccf57b"
+    },
+    {
+      "path": "assets/video-thumbnails/tPMUTFuXAyU.jpg",
+      "bytes": 29243,
+      "sha256": "2e629464573522b0074686ce24c05109b10f093c71c2c8642304881b666961d2"
+    },
+    {
+      "path": "assets/video-thumbnails/untLDcPPdsw.jpg",
+      "bytes": 23513,
+      "sha256": "8641883dc4f199643c103e4ab9d99b169718050838b81c69099b94dad3f89dad"
+    },
+    {
+      "path": "assets/video-thumbnails/Vjc7gYGphR0.jpg",
+      "bytes": 24929,
+      "sha256": "7ef7be4a90e702fe27a8d92f6aff807d320862a64b188551896b02a4f35c2a40"
+    },
+    {
+      "path": "assets/video-thumbnails/WW4UzQKBK4o.jpg",
+      "bytes": 15043,
+      "sha256": "2be2a3f016478478ee57a7087eac4acb28a10a0a66bc0ba74b2ede322dfe7b2d"
+    },
+    {
+      "path": "assets/video-thumbnails/xLLwZwndz3M.jpg",
+      "bytes": 16297,
+      "sha256": "c973aad65a2c83d16bc79e7bcdb3e4d3869b688dee6f8639be99f08b904f93e6"
+    },
+    {
+      "path": "assets/video-thumbnails/xO7xJ1sTyPI.jpg",
+      "bytes": 14918,
+      "sha256": "d9dba830daf5deff1513e10c9e94394a14d939571ad865388c11090cf50278c2"
+    },
+    {
+      "path": "assets/video-thumbnails/zx04Kl8y4dE.jpg",
+      "bytes": 16845,
+      "sha256": "125b2560ddfb98c69285184c12e012d56aeb92b6a794c2201d7e6e6a4d74bf16"
+    },
+    {
+      "path": "downloads/Business-Services-Supplementary-Delivery-Program.docx",
+      "bytes": 61037,
+      "sha256": "69b14abd33036342de748484d98dbf05d8c787e425b74e4f3d9f280947e845a1"
+    },
+    {
+      "path": "downloads/presentations/T01-M01-Purpose-audience-and-software-choice.pptx",
+      "bytes": 1798265,
+      "sha256": "341c4330f655952c24496321a01057063ff09e058f68865980b1c4385e8ef983"
+    },
+    {
+      "path": "downloads/presentations/T01-M02-Ergonomic-and-safe-technology-use.pptx",
+      "bytes": 2045389,
+      "sha256": "f9b309ceff6dfd52b093119f151de45372a0f738924b2675ac4f6efaaf25d7c2"
+    },
+    {
+      "path": "downloads/presentations/T01-M03-Accurate-data-and-file-control.pptx",
+      "bytes": 1950230,
+      "sha256": "1c6259f87fbb0875cae02e7e5538c9d3bc39f16211aad10eb645ad39c5adddfe"
+    },
+    {
+      "path": "downloads/presentations/T01-M04-Digital-workplace-communication.pptx",
+      "bytes": 2093889,
+      "sha256": "32847dc4ef362062b615913efdbf76d6934f6782d1e9cc272fdf20ec8171289a"
+    },
+    {
+      "path": "downloads/presentations/T02-M01-WHS-roles-and-consultation.pptx",
+      "bytes": 2012733,
+      "sha256": "55be58b8b4f000493cc29e70c1403b563a4d2a9fd5cf3260314a4fc72ed7d111"
+    },
+    {
+      "path": "downloads/presentations/T02-M02-Hazards-risks-and-controls.pptx",
+      "bytes": 2259636,
+      "sha256": "889dfe768e057963b43c8fb017f2ba007a5a30c2e6b61f505944dab9d30c8d64"
+    },
+    {
+      "path": "downloads/presentations/T02-M03-Incidents-emergencies-and-records.pptx",
+      "bytes": 2009242,
+      "sha256": "98a366cdc799fabd65b9d022c7c2c6ddd2cdd5bc3384d1366d2c06908df1a816"
+    },
+    {
+      "path": "downloads/presentations/T02-M04-Secure-workplace-information.pptx",
+      "bytes": 1955421,
+      "sha256": "ff563ef405b0e3c3787f35c13383f992a712a2083ead37189a08546ff6bd11ec"
+    },
+    {
+      "path": "downloads/presentations/T03-M01-Business-context-roles-and-responsibilities.pptx",
+      "bytes": 2034284,
+      "sha256": "88773768e0a6ad8643e73aa834975e734ad1f85a93f023867261053b715e8437"
+    },
+    {
+      "path": "downloads/presentations/T03-M02-Plan-workplace-communication.pptx",
+      "bytes": 1936930,
+      "sha256": "19d1339661c43359a090eb842b34a5a1fdc69d3f7ea71cce84eb6e6a628618bb"
+    },
+    {
+      "path": "downloads/presentations/T03-M03-Inclusive-communication-and-barriers.pptx",
+      "bytes": 2030628,
+      "sha256": "770bf653d0a18840bc23dc8a795a38b183e8f9051e9999256cc00c44ea7245dc"
+    },
+    {
+      "path": "downloads/presentations/T03-M04-Teamwork-workload-and-routine-problems.pptx",
+      "bytes": 2399539,
+      "sha256": "b96cd5b3867b03441c515841627e8a82f3988249875a74bcc7c21c2c1b84bfc2"
+    },
+    {
+      "path": "downloads/presentations/T04-M01-Wellbeing-factors-and-early-signs.pptx",
+      "bytes": 1832292,
+      "sha256": "b7c3cb3439bec68ca9423434d642a0bb227534058257969733ed39e3898be3aa"
+    },
+    {
+      "path": "downloads/presentations/T04-M02-Communication-styles-and-methods.pptx",
+      "bytes": 2333790,
+      "sha256": "a9aa53c6fcbb36d854a308f558e623984cbf89e3bf6634419998c04675772b45"
+    },
+    {
+      "path": "downloads/presentations/T04-M03-Workplace-wellbeing-resources.pptx",
+      "bytes": 2073034,
+      "sha256": "f43bc36bdf3dcfd6fee5a0c282afa714cce0c89cdd88c5920e97d8c5794569ec"
+    },
+    {
+      "path": "downloads/presentations/T04-M04-Plan-and-review-a-supervisor-conversation.pptx",
+      "bytes": 1934228,
+      "sha256": "6499ffe30d213476415550c4109f1fe60b6d192aafa2d7d4e25664acad9b2421"
+    },
+    {
+      "path": "downloads/presentations/T05-M01-Goals-KPIs-and-priorities.pptx",
+      "bytes": 2646665,
+      "sha256": "a3971b4da8b5451ab8870fac13e3928bc4395057dcc9c2896b111039ac99e83e"
+    },
+    {
+      "path": "downloads/presentations/T05-M02-Digital-work-plans-and-contingencies.pptx",
+      "bytes": 2314725,
+      "sha256": "b1e1fcf7f49342667b5e83ca074206005758eeb7319761381ccfd27a5d2b7309"
+    },
+    {
+      "path": "downloads/presentations/T05-M03-Performance-feedback-and-development.pptx",
+      "bytes": 2372028,
+      "sha256": "273034a94d3230fb849a2c7708b1d66829459c271c14d0f6c020ddd1de477e6e"
+    },
+    {
+      "path": "downloads/presentations/T05-M04-Document-purpose-layout-and-style.pptx",
+      "bytes": 2171294,
+      "sha256": "6d87c148fc06eea7f08ca4d25c1454704ea7fe36bc4f46ce849f992be922155e"
+    },
+    {
+      "path": "downloads/presentations/T05-M05-Produce-proofread-store-and-present.pptx",
+      "bytes": 2090467,
+      "sha256": "3e5eaee9c9e6d21828911f7189d5c095c79f4280ec43fa8e4b2dedb6d85f2f84"
+    },
+    {
+      "path": "downloads/presentations/T06-M01-Sustainability-foundations.pptx",
+      "bytes": 1871306,
+      "sha256": "27aeb9a5f24e69f655176f6304413db59ef0a63bdff5f9c050ad5aa08cade895"
+    },
+    {
+      "path": "downloads/presentations/T06-M02-Measure-resource-use-and-inefficiency.pptx",
+      "bytes": 1847035,
+      "sha256": "421919b42ed16b381390996b4fbf77339d6a47603416a4ab55255be4f16fe565"
+    },
+    {
+      "path": "downloads/presentations/T06-M03-Improvement-proposals-and-reporting.pptx",
+      "bytes": 2222007,
+      "sha256": "b9df5ce5399afdee2554281a8f61a3ecbf7a0b44a700b7d5658035d5dabd9578"
+    },
+    {
+      "path": "downloads/presentations/T06-M04-Inclusive-work-practices.pptx",
+      "bytes": 2023913,
+      "sha256": "8d60c2015d6360231bbadba082d9d6804bae8d34999b4ddad305556e17b8701e"
+    },
+    {
+      "path": "downloads/presentations/T06-M05-Accessible-electronic-presentations.pptx",
+      "bytes": 2334164,
+      "sha256": "7d0f0a0f893e096300e89de43b1d85900f730dd0fef962c90b00d447edde2066"
+    },
+    {
+      "path": "downloads/presentations/T07-M01-Define-the-problem-and-consult-stakeholders.pptx",
+      "bytes": 2000856,
+      "sha256": "4c195a2a405981d40f154543b97a327fe3d47f2b4d5b6b95d748ff1df911e90c"
+    },
+    {
+      "path": "downloads/presentations/T07-M02-Generate-and-evaluate-solutions.pptx",
+      "bytes": 2150199,
+      "sha256": "5fe054d1855fe6fcb6246db0b8833c6dfd437fcdfdfaf95dea77e8f19dac821e"
+    },
+    {
+      "path": "downloads/presentations/T07-M03-Present-challenge-and-review-a-solution.pptx",
+      "bytes": 1892828,
+      "sha256": "26c0313f0f52942e63cabf9e42d1fdff8240f5a3d16fc7008281fc87a48a2620"
+    },
+    {
+      "path": "downloads/presentations/T07-M04-Forecast-and-monitor-business-resources.pptx",
+      "bytes": 2046220,
+      "sha256": "c7bb99fe16d1fb8a0a7607d3bef2e21f785f66f27db4d4ba413835a3bf4ef669"
+    },
+    {
+      "path": "index.html",
+      "bytes": 1026,
+      "sha256": "8c52d7fe1da2b54b2d63ee49f4b35d34aa18cce9df74817a328f9c764c3f1afb"
+    },
+    {
+      "path": "learning-record.html",
+      "bytes": 923,
+      "sha256": "397ad8b3a716aac007170e541c797b4005c1514043b69a598ec86b4ef64efa07"
+    },
+    {
+      "path": "lesson.html",
+      "bytes": 892,
+      "sha256": "1caddfe16dfe1c222f07d87b6db91387bbdb1d37f3ab35ff372efec90093140d"
+    },
+    {
+      "path": "presentation.html",
+      "bytes": 903,
+      "sha256": "9bc16e77ca069ce2d4614e1d7fe2f0a9ecbc24d5189404c519d95ace2ff623b6"
+    },
+    {
+      "path": "presentations.html",
+      "bytes": 927,
+      "sha256": "c1ff3ce0e064b81c1b7b28cbd7b5357da8fb3ae439157811a7dac22063347781"
+    },
+    {
+      "path": "resources.html",
+      "bytes": 907,
+      "sha256": "edb9b0c43ae0f1f898152cdc8fe251b3654f81a32aba974ea18d35540b0bc3a2"
+    },
+    {
+      "path": "task.html",
+      "bytes": 864,
+      "sha256": "01ede303bc76b0a832cbb4c3e068c5909f4e409e88cf3a916233ade4dbba7dc8"
+    },
+    {
+      "path": "teacher.html",
+      "bytes": 1005,
+      "sha256": "fea2bda7ed5008bc3cfbe491e99c33fc824df65d4c8c95f43dcbd1afc93e65ae"
+    },
+    {
+      "path": "video-library.html",
+      "bytes": 890,
+      "sha256": "0859a4c107b13ac840d7a88310b35b43f6841e4978873b89339d9285e063166a"
+    }
+  ]
+}

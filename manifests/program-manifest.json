@@ -1,0 +1,2280 @@
+{
+  "schema_version": "2.0",
+  "artifact_id": "bsb30120-supplementary-delivery-program",
+  "version": "2.0",
+  "build_id": "bsb30120-supplementary-2026-08-25-v2",
+  "generated_at": "2026-08-25T04:53:58+10:00",
+  "course": {
+    "title": "Business Services",
+    "cohort": "2026–2027",
+    "rto_context": "NSW Department of Education RTO 90333",
+    "framework": "NESA Business Services Curriculum Framework, BSBv8.1 basis for 2026 HSC and beyond",
+    "qualification": "BSB30120 Certificate III in Business"
+  },
+  "units": [
+    {
+      "code": "BSBTEC201",
+      "title": "Use business software applications",
+      "task_id": 1
+    },
+    {
+      "code": "BSBTEC202",
+      "title": "Use digital technologies to communicate in a work environment",
+      "task_id": 1
+    },
+    {
+      "code": "BSBWHS311",
+      "title": "Assist with maintaining workplace safety",
+      "task_id": 2
+    },
+    {
+      "code": "BSBINS302",
+      "title": "Organise workplace information",
+      "task_id": 2
+    },
+    {
+      "code": "BSBXCM301",
+      "title": "Engage in workplace communication",
+      "task_id": 3
+    },
+    {
+      "code": "BSBOPS201",
+      "title": "Work effectively in business environments",
+      "task_id": 3
+    },
+    {
+      "code": "BSBPEF201",
+      "title": "Support personal wellbeing in the workplace",
+      "task_id": 4
+    },
+    {
+      "code": "BSBPEF301",
+      "title": "Organise personal work priorities",
+      "task_id": 5
+    },
+    {
+      "code": "BSBTEC301",
+      "title": "Design and produce business documents",
+      "task_id": 5
+    },
+    {
+      "code": "BSBSUS211",
+      "title": "Participate in sustainable work practices",
+      "task_id": 6
+    },
+    {
+      "code": "BSBTWK301",
+      "title": "Use inclusive work practices",
+      "task_id": 6
+    },
+    {
+      "code": "BSBTEC303",
+      "title": "Create electronic presentations",
+      "task_id": 6
+    },
+    {
+      "code": "BSBCRT311",
+      "title": "Apply critical thinking skills in a team environment",
+      "task_id": 7
+    },
+    {
+      "code": "BSBOPS301",
+      "title": "Maintain business resources",
+      "task_id": 7
+    }
+  ],
+  "source_contract": {
+    "source_map": "source-map-v1.json",
+    "authority_state": "SOURCE_READY_WITH_EXPLICIT_CONFIRMATIONS",
+    "assessment_package_controls_formal_assessment": true
+  },
+  "release_state": {
+    "local_preparation": "complete",
+    "repository": "stevencowell/BSB30120-Business-Services",
+    "branch": "main",
+    "pages_source": "main:/",
+    "live_url": "https://stevencowell.github.io/BSB30120-Business-Services/",
+    "committed": false,
+    "pushed": false,
+    "deployed": false,
+    "classroom_posted": false,
+    "live_verified": false,
+    "public_release_authority": true,
+    "public_release_authority_date": "2026-08-25",
+    "authority_source": "Steve's explicit instruction in this task",
+    "state": "NETWORK_ALIGNED_ACCEPTANCE_CANDIDATE"
+  },
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Let’s get tech savvy",
+      "planned_hours": 25,
+      "units": [
+        {
+          "code": "BSBTEC201",
+          "title": "Use business software applications"
+        },
+        {
+          "code": "BSBTEC202",
+          "title": "Use digital technologies to communicate in a work environment"
+        }
+      ],
+      "assessment_state": "Current controlled student package located",
+      "task_route": "task.html?id=1",
+      "activity_route": "activities.html#task-1",
+      "modules": [
+        {
+          "id": 1,
+          "title": "Purpose, audience and software choice",
+          "purpose": "Make a defensible software choice before beginning work.",
+          "success_criteria": [
+            "Identify the task purpose, audience, required format and presentation standard.",
+            "Compare available applications by function rather than habit.",
+            "Clarify an unclear requirement with the right person before producing work."
+          ],
+          "lesson_route": "lesson.html?task=1&module=1",
+          "photo": "assets/images/t1-purpose-software.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=1&module=1",
+            "library_route": "presentations.html#task-1",
+            "pptx_path": "downloads/presentations/T01-M01-Purpose-audience-and-software-choice.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "untLDcPPdsw",
+            "title": "The Microsoft Office app – Word, Excel, PowerPoint & more",
+            "channel": "Microsoft 365",
+            "duration": "1:13",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=1&module=1",
+            "library_route": "video-library.html#task-1",
+            "watch_for": "Which visible functions suit a document, a calculation table and a presentation, and which output would still need checking with the recipient?",
+            "follow_up": "Recommend a two-application workflow for attendance data and a manager briefing. Name the handover format and one requirement to clarify before work begins.",
+            "non_video_fallback": "Use assets/images/t1-purpose-software.png and its document, spreadsheet and communication panels. Label the job each panel is best suited to, then justify one handover between two tools.",
+            "boundary": "The clip demonstrates Microsoft products; the approved school applications, licences and file rules still control."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=1&module=1#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        },
+        {
+          "id": 2,
+          "title": "Ergonomic and safe technology use",
+          "purpose": "Set up and use a workstation in a way that supports safe, sustained work.",
+          "success_criteria": [
+            "Recognise features of a neutral working posture.",
+            "Adjust furniture, equipment and lighting to the individual and task.",
+            "Use breaks, task variation and reporting when discomfort or a fault appears."
+          ],
+          "lesson_route": "lesson.html?task=1&module=2",
+          "photo": "assets/images/t1-ergonomic-workstation.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=1&module=2",
+            "library_route": "presentations.html#task-1",
+            "pptx_path": "downloads/presentations/T01-M02-Ergonomic-and-safe-technology-use.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "Cl4xGDcmwEc",
+            "title": "Why is sitting so bad for us, and what can we do about it?",
+            "channel": "SafeWork NSW",
+            "duration": "4:04",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=1&module=2",
+            "library_route": "video-library.html#task-1",
+            "watch_for": "Which two changes interrupt prolonged sitting, and which could be added to a normal office work block without creating a new local procedure?",
+            "follow_up": "Combine one movement or task-change action from the clip with two workstation checks from the theory: feet, shoulders, wrists, screen or glare.",
+            "non_video_fallback": "Inspect assets/images/t1-ergonomic-workstation.png for monitor height, chair support, relaxed shoulders, neutral wrists and flat feet. Add one planned posture or task change.",
+            "boundary": "This does not replace an individual ergonomic assessment, medical advice or the school’s WHS and fault-reporting process."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=1&module=2#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        },
+        {
+          "id": 3,
+          "title": "Accurate data and file control",
+          "purpose": "Enter, check, format, name and store information so another worker can recover the right version.",
+          "success_criteria": [
+            "Use a deliberate check against the source and task requirement.",
+            "Apply consistent file names and folder locations.",
+            "Separate working drafts from an approved final output."
+          ],
+          "lesson_route": "lesson.html?task=1&module=3",
+          "photo": "assets/images/t1-data-file-control.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=1&module=3",
+            "library_route": "presentations.html#task-1",
+            "pptx_path": "downloads/presentations/T01-M03-Accurate-data-and-file-control.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "P3arDVj28zU",
+            "title": "Use version history to go back to a previous version of a file in Microsoft 365",
+            "channel": "Microsoft 365 Copilot help & learning",
+            "duration": "0:50",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=1&module=3",
+            "library_route": "video-library.html#task-1",
+            "watch_for": "What can version history recover that a string of files named FINAL, FINAL2 and newest cannot reliably show?",
+            "follow_up": "Design a routine that includes source checking, an approved file name and folder, draft/final status and a recovery step. Explain why version history does not prove the data itself is accurate.",
+            "non_video_fallback": "Sequence the trays, scanner and folder tiles in assets/images/t1-data-file-control.png from intake to checked final output, then add a recovery point and an independent accuracy check.",
+            "boundary": "The organisation’s naming, retention, disposal and storage rules control; the clip only demonstrates one version-recovery feature."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=1&module=3#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        },
+        {
+          "id": 4,
+          "title": "Digital workplace communication",
+          "purpose": "Choose a suitable digital channel and send a clear, secure, professional message.",
+          "success_criteria": [
+            "Match communication method to purpose, audience and urgency.",
+            "Structure a message so the required action is easy to find.",
+            "Apply privacy, security and suspicious-message checks before acting."
+          ],
+          "lesson_route": "lesson.html?task=1&module=4",
+          "photo": "assets/images/t1-digital-communication.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=1&module=4",
+            "library_route": "presentations.html#task-1",
+            "pptx_path": "downloads/presentations/T01-M04-Digital-workplace-communication.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "O2DOQhG8D1A",
+            "title": "Phishing – AFP Cybercrime Series",
+            "channel": "Australian Federal Police",
+            "duration": "1:43",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=1&module=4",
+            "library_route": "video-library.html#task-1",
+            "watch_for": "Which clues make a digital request suspicious, and what safe verification action breaks the pressure to respond immediately?",
+            "follow_up": "Write a short workplace message with a clear purpose, action and deadline, then add the recipient, link, attachment and confidentiality checks you would complete before sending.",
+            "non_video_fallback": "Use assets/images/t1-digital-communication.png as a send-check scene: identify audience, channel, required action, deadline, privacy risk and one independent verification route.",
+            "boundary": "Follow the school’s current cyber-security and incident-reporting process; never use the clip as a substitute procedure."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=1&module=4#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        }
+      ],
+      "presentation_library_route": "presentations.html#task-1",
+      "video_library_route": "video-library.html#task-1"
+    },
+    {
+      "id": 2,
+      "title": "Organising business safely",
+      "planned_hours": 40,
+      "units": [
+        {
+          "code": "BSBWHS311",
+          "title": "Assist with maintaining workplace safety"
+        },
+        {
+          "code": "BSBINS302",
+          "title": "Organise workplace information"
+        }
+      ],
+      "assessment_state": "Current controlled student package located",
+      "task_route": "task.html?id=2",
+      "activity_route": "activities.html#task-2",
+      "modules": [
+        {
+          "id": 1,
+          "title": "WHS roles and consultation",
+          "purpose": "Recognise WHS responsibilities and contribute useful information through the organisation’s consultation process.",
+          "success_criteria": [
+            "Distinguish a worker’s actions from a supervisor’s or organisation’s responsibilities.",
+            "Explain why consultation should occur before and during workplace change.",
+            "Record and follow up a safety concern through the approved process."
+          ],
+          "lesson_route": "lesson.html?task=2&module=1",
+          "photo": "assets/images/t2-whs-consultation.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=2&module=1",
+            "library_route": "presentations.html#task-2",
+            "pptx_path": "downloads/presentations/T02-M01-WHS-roles-and-consultation.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "0qMJG9YMhUk",
+            "title": "Consultation - an employer's responsibility",
+            "channel": "WorkSafe Victoria",
+            "duration": "2:23",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=2&module=1",
+            "library_route": "video-library.html#task-2",
+            "watch_for": "What turns consultation into a genuine chance for workers to shape a WHS decision rather than an announcement after the decision?",
+            "follow_up": "For an equipment-location change, write two questions for affected workers, identify who needs the information, and state how the agreed action and review will be recorded.",
+            "non_video_fallback": "Use assets/images/t2-whs-consultation.png. Identify how each person can see the shared layout and contribute, then add one missing stakeholder and one review question.",
+            "boundary": "The clip is Victorian employer guidance. Use it for the consultation principle only; current NSW law, RTO and local school procedures control."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=2&module=1#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        },
+        {
+          "id": 2,
+          "title": "Hazards, risks and controls",
+          "purpose": "Describe a hazard and risk clearly, then prefer stronger controls where reasonably practicable.",
+          "success_criteria": [
+            "Separate the hazard from the possible harm and exposure.",
+            "Compare control options using the hierarchy of control.",
+            "Recognise that local risk processes and authorised decisions still apply."
+          ],
+          "lesson_route": "lesson.html?task=2&module=2",
+          "photo": "assets/images/t2-hazards-risks-controls.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=2&module=2",
+            "library_route": "presentations.html#task-2",
+            "pptx_path": "downloads/presentations/T02-M02-Hazards-risks-and-controls.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "KvZemqIqYC0",
+            "title": "Hierarchy of Controls",
+            "channel": "Workplace Safety and Health Council",
+            "duration": "4:13",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=2&module=2",
+            "library_route": "video-library.html#task-2",
+            "watch_for": "How does the order of the hierarchy change reliance on worker memory or behaviour, and why are administrative controls and PPE lower-order choices?",
+            "follow_up": "For one observable office hazard, separate hazard, exposure and possible harm. Compare a lower-order control with a stronger control and state how effectiveness would be checked.",
+            "non_video_fallback": "Scan the walking path, storage and powered equipment in assets/images/t2-hazards-risks-controls.png. Name one hazard, one exposure and two controls at different levels.",
+            "boundary": "The Singapore council clip explains the general hierarchy. Current NSW requirements and the authorised workplace risk process decide what is reasonably practicable."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=2&module=2#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        },
+        {
+          "id": 3,
+          "title": "Incidents, emergencies and records",
+          "purpose": "Respond within role, follow the current local emergency process and create accurate records for review.",
+          "success_criteria": [
+            "Prioritise immediate safety and authorised directions during an emergency.",
+            "Distinguish an incident, injury, hazard and emergency record.",
+            "Use factual observations to support review and improvement."
+          ],
+          "lesson_route": "lesson.html?task=2&module=3",
+          "photo": "assets/images/t2-incidents-emergencies.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=2&module=3",
+            "library_route": "presentations.html#task-2",
+            "pptx_path": "downloads/presentations/T02-M03-Incidents-emergencies-and-records.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "3LHyS3b_Q4A",
+            "title": "When a notifiable incident occurs: incident notification and site preservation",
+            "channel": "SafeWork NSW",
+            "duration": "6:06",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=2&module=3",
+            "library_route": "video-library.html#task-2",
+            "watch_for": "Which facts need to be communicated after a serious incident, and what must not be disturbed before the authorised response is complete?",
+            "follow_up": "Write a factual fictional debrief entry containing observation, time/place, action within role, notification and one review action. Leave out blame and an untested cause.",
+            "non_video_fallback": "Use assets/images/t2-incidents-emergencies.png to identify the unobstructed route, coordinator roles and exit symbol, then write only the local questions that must be confirmed before a drill.",
+            "boundary": "The clip concerns notifiable incidents. Learners must first follow alarms, wardens, teacher direction and the current site emergency procedure; they do not decide notification duties."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=2&module=3#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        },
+        {
+          "id": 4,
+          "title": "Secure workplace information",
+          "purpose": "Collect, organise, distribute, store and improve information within current workplace rules.",
+          "success_criteria": [
+            "Check the relevance, reliability and currency of information.",
+            "Apply access, privacy, security and storage requirements.",
+            "Seek feedback and improve an information process without changing authority."
+          ],
+          "lesson_route": "lesson.html?task=2&module=4",
+          "photo": "assets/images/t2-secure-information.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=2&module=4",
+            "library_route": "presentations.html#task-2",
+            "pptx_path": "downloads/presentations/T02-M04-Secure-workplace-information.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "tPMUTFuXAyU",
+            "title": "Privacy in the Australian Public Service",
+            "channel": "Office of the Australian Information Commissioner",
+            "duration": "1:47",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=2&module=4",
+            "library_route": "video-library.html#task-2",
+            "watch_for": "Which decisions about collection, access, use and sharing protect personal information during ordinary workplace tasks?",
+            "follow_up": "Create a five-step information routine covering authority/currentness, naming, approved storage, need-to-know access and authorised disposal, then add one feedback point for process improvement.",
+            "non_video_fallback": "Inspect the blank file tabs, lockable drawer, locked screen and lidded disposal bin in assets/images/t2-secure-information.png. Match each control to a stage in the record’s life.",
+            "boundary": "The clip is Australian Public Service privacy guidance. The school’s current privacy, records, access and disposal rules control the exact process."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=2&module=4#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        }
+      ],
+      "presentation_library_route": "presentations.html#task-2",
+      "video_library_route": "video-library.html#task-2"
+    },
+    {
+      "id": 3,
+      "title": "Working in industry",
+      "planned_hours": 40,
+      "units": [
+        {
+          "code": "BSBXCM301",
+          "title": "Engage in workplace communication"
+        },
+        {
+          "code": "BSBOPS201",
+          "title": "Work effectively in business environments"
+        }
+      ],
+      "assessment_state": "Current controlled student package located",
+      "task_route": "task.html?id=3",
+      "activity_route": "activities.html#task-3",
+      "modules": [
+        {
+          "id": 1,
+          "title": "Business context, roles and responsibilities",
+          "purpose": "Use organisational information to understand your role, responsibilities, standards and support pathways.",
+          "success_criteria": [
+            "Locate the organisational documents relevant to a work task.",
+            "Distinguish your role from another worker’s or supervisor’s authority.",
+            "Escalate an issue to an appropriate person with useful information."
+          ],
+          "lesson_route": "lesson.html?task=3&module=1",
+          "photo": "assets/images/t3-business-context.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=3&module=1",
+            "library_route": "presentations.html#task-3",
+            "pptx_path": "downloads/presentations/T03-M01-Business-context-roles-and-responsibilities.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "QvNIarO0I4U",
+            "title": "Understanding your work health and safety responsibilities",
+            "channel": "NT WorkSafe",
+            "duration": "3:14",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=3&module=1",
+            "library_route": "video-library.html#task-3",
+            "watch_for": "Which responsibilities sit with a worker, which sit more broadly with the organisation, and when should a worker stop and seek authorised help?",
+            "follow_up": "Map one routine business task to a role description, code/procedure or workflow and a support person. Separate one action within role from one matter to escalate.",
+            "non_video_fallback": "Use assets/images/t3-business-context.png. Describe what the group can observe and check about the minor fault, then identify the authorised person or document needed before action.",
+            "boundary": "The clip is WHS-focused and from NT WorkSafe; use it to practise role boundaries, not to replace NSW, RTO or school documents."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=3&module=1#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        },
+        {
+          "id": 2,
+          "title": "Plan workplace communication",
+          "purpose": "Plan and deliver a workplace message that is clear, respectful and suited to the audience.",
+          "success_criteria": [
+            "State the purpose and desired response before choosing the channel.",
+            "Organise essential information in a logical order.",
+            "Use questions and confirmation to check shared understanding."
+          ],
+          "lesson_route": "lesson.html?task=3&module=2",
+          "photo": "assets/images/t3-plan-communication.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=3&module=2",
+            "library_route": "presentations.html#task-3",
+            "pptx_path": "downloads/presentations/T03-M02-Plan-workplace-communication.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "Hy0xzbXiqPk",
+            "title": "How to use the Australian Government Style Manual",
+            "channel": "Australian Public Service Commission",
+            "duration": "2:47",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=3&module=2",
+            "library_route": "video-library.html#task-3",
+            "watch_for": "What makes a current style source useful before drafting or approving workplace content, and which qualities does it aim to make consistent?",
+            "follow_up": "Plan a changed-deadline message: purpose, audience, method, three key points, one clarifying question and a short written record after the conversation.",
+            "non_video_fallback": "Use assets/images/t3-plan-communication.png. Read the eye contact, open posture, pause and blank notebook as a communication sequence: open, explain, clarify, listen, confirm and record.",
+            "boundary": "The Australian Government Style Manual is a public example. The school or workplace’s current style guide and communication protocol control local work."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=3&module=2#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        },
+        {
+          "id": 3,
+          "title": "Inclusive communication and barriers",
+          "purpose": "Recognise communication barriers and make respectful adjustments within the organisation’s process.",
+          "success_criteria": [
+            "Identify environmental, language, cultural, access and assumption-based barriers.",
+            "Adjust language, method, pace or format without patronising the receiver.",
+            "Seek feedback and support when a barrier remains."
+          ],
+          "lesson_route": "lesson.html?task=3&module=3",
+          "photo": "assets/images/t3-inclusive-communication.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=3&module=3",
+            "library_route": "presentations.html#task-3",
+            "pptx_path": "downloads/presentations/T03-M03-Inclusive-communication-and-barriers.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "8RBqENzb9rM",
+            "title": "2.3 Disability Employment Basics - Using inclusive language",
+            "channel": "jobaccessgovau",
+            "duration": "1:49",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=3&module=3",
+            "library_route": "video-library.html#task-3",
+            "watch_for": "Which language choices focus on the person and participation without making assumptions or reducing someone to a label?",
+            "follow_up": "Identify three barriers in a rapid, acronym-heavy briefing and propose a plain-language, access and participation adjustment. Add one respectful question before assuming what helps.",
+            "non_video_fallback": "Use assets/images/t3-inclusive-communication.png to audit seating, sight lines, lighting, captions and turn-taking. Identify one barrier not solved by the visible setup.",
+            "boundary": "Ask the person what supports participation and use the organisation’s approved adjustment process for formal decisions."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=3&module=3#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        },
+        {
+          "id": 4,
+          "title": "Teamwork, workload and routine problems",
+          "purpose": "Coordinate work, manage a realistic workload and seek help when a routine problem exceeds your role.",
+          "success_criteria": [
+            "Use objectives, deadlines, dependencies and impact to set priorities.",
+            "Communicate progress and constraints before a deadline fails.",
+            "Contribute to a routine solution and escalate when needed."
+          ],
+          "lesson_route": "lesson.html?task=3&module=4",
+          "photo": "assets/images/t3-teamwork-workload.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=3&module=4",
+            "library_route": "presentations.html#task-3",
+            "pptx_path": "downloads/presentations/T03-M04-Teamwork-workload-and-routine-problems.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "0yru3l3kv_Y",
+            "title": "The golden rules of task management with Microsoft To Do",
+            "channel": "Microsoft 365",
+            "duration": "1:37",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=3&module=4",
+            "library_route": "video-library.html#task-3",
+            "watch_for": "Which task-management habits make commitments, deadlines and next actions visible rather than relying on memory?",
+            "follow_up": "Order four fictional tasks using urgency, importance, dependency and missing information. Record one action to communicate and one matter that needs escalation.",
+            "non_video_fallback": "Use the board, weekly planner, clock and urgent folder in assets/images/t3-teamwork-workload.png. Rank the visible demands and state which item blocks another person.",
+            "boundary": "Microsoft To Do is an example tool. Use the school’s approved system and do not treat a tool’s flag as the final priority decision."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=3&module=4#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        }
+      ],
+      "presentation_library_route": "presentations.html#task-3",
+      "video_library_route": "video-library.html#task-3"
+    },
+    {
+      "id": 4,
+      "title": "Wellbeing",
+      "planned_hours": 10,
+      "units": [
+        {
+          "code": "BSBPEF201",
+          "title": "Support personal wellbeing in the workplace"
+        }
+      ],
+      "assessment_state": "Current controlled student package located",
+      "task_route": "task.html?id=4",
+      "activity_route": "activities.html#task-4",
+      "modules": [
+        {
+          "id": 1,
+          "title": "Wellbeing factors and early signs",
+          "purpose": "Identify factors that can support or reduce wellbeing and respond early within your role.",
+          "success_criteria": [
+            "Describe personal and workplace factors without diagnosing a person.",
+            "Recognise changes that may signal support or workload review is needed.",
+            "Choose a proportionate self-management, communication or support action."
+          ],
+          "lesson_route": "lesson.html?task=4&module=1",
+          "photo": "assets/images/t4-wellbeing-factors.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=4&module=1",
+            "library_route": "presentations.html#task-4",
+            "pptx_path": "downloads/presentations/T04-M01-Wellbeing-factors-and-early-signs.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "qQT7m98q6D0",
+            "title": "WHS Regulations - Psychosocial hazards",
+            "channel": "Comcare",
+            "duration": "1:37",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=4&module=1",
+            "library_route": "video-library.html#task-4",
+            "watch_for": "Which work conditions are psychosocial hazards, and why should the response address the work design or environment rather than diagnose an individual?",
+            "follow_up": "For a fictional week of unclear priorities and interruptions, identify two work factors, two observable early signs and a privacy-safe early response within role.",
+            "non_video_fallback": "Use assets/images/t4-wellbeing-factors.png to separate observable details from assumptions, then suggest one work clarification, one recovery action and one support pathway.",
+            "boundary": "This is WHS learning, not diagnosis, treatment or crisis support. Current school support and emergency pathways control."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=4&module=1#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        },
+        {
+          "id": 2,
+          "title": "Communication styles and methods",
+          "purpose": "Compare passive, aggressive and assertive communication and choose a suitable method for a wellbeing concern.",
+          "success_criteria": [
+            "Recognise the likely effect of passive, aggressive and assertive styles.",
+            "Choose between direct, indirect, formal and informal methods for a purpose.",
+            "Frame a clear observation, impact and reasonable request."
+          ],
+          "lesson_route": "lesson.html?task=4&module=2",
+          "photo": "assets/images/t4-communication-styles.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=4&module=2",
+            "library_route": "presentations.html#task-4",
+            "pptx_path": "downloads/presentations/T04-M02-Communication-styles-and-methods.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "Vjc7gYGphR0",
+            "title": "Assertiveness Techniques",
+            "channel": "Australian Institute of Management",
+            "duration": "1:01",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=4&module=2",
+            "library_route": "video-library.html#task-4",
+            "watch_for": "Which techniques make a message direct and respectful without becoming passive, blaming or aggressive?",
+            "follow_up": "Rewrite one aggressive workload statement as an observable situation, impact and reasonable request, then choose a private spoken, written or formal method and justify it.",
+            "non_video_fallback": "Use assets/images/t4-communication-styles.png. Identify how eye contact, open hands, balanced seating and listening support assertiveness; then draft the actual words.",
+            "boundary": "The clip is a brief training preview. Use the adjacent theory and teacher feedback for the full passive/aggressive/assertive comparison."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=4&module=2#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        },
+        {
+          "id": 3,
+          "title": "Workplace wellbeing resources",
+          "purpose": "Compare workplace wellbeing resources and use the current authorised access pathway.",
+          "success_criteria": [
+            "Distinguish formal resources from informal support.",
+            "Compare confidentiality, expertise, availability and referral needs.",
+            "Locate the organisation’s current EAP or support information without inventing access details."
+          ],
+          "lesson_route": "lesson.html?task=4&module=3",
+          "photo": "assets/images/t4-wellbeing-resources.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=4&module=3",
+            "library_route": "presentations.html#task-4",
+            "pptx_path": "downloads/presentations/T04-M03-Workplace-wellbeing-resources.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "honest-gap-equivalent",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=4&module=3",
+            "library_route": "video-library.html#task-4",
+            "reason": "No public video can responsibly state this course’s current EAP provider, eligibility, booking route, session limits, privacy limits or emergency arrangements. Promotional provider clips were rejected because those facts vary and the authorised local source is missing.",
+            "follow_up": "Compare a trusted-person support, a supervisor/HR pathway and an EAP or professional service by help offered, limit and verification source. Mark the current school/RTO route Teacher/RTO to confirm.",
+            "non_video_fallback": "Use assets/images/t4-wellbeing-resources.png and the theory as an annotated local equivalent. Match each generic help tile to informal support, workplace support, professional support or emergency help, without inventing contact details.",
+            "boundary": "Do not publish a provider, phone number, eligibility claim or privacy promise until verified from the current authorised school/RTO source.",
+            "teacher_rto_to_confirm": "Confirm the current local EAP/support provider, access pathway and privacy arrangements before use."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=4&module=3#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        },
+        {
+          "id": 4,
+          "title": "Plan and review a supervisor conversation",
+          "purpose": "Prepare, conduct and review a respectful conversation about a workplace wellbeing factor.",
+          "success_criteria": [
+            "Set a clear purpose and reasonable desired outcome.",
+            "Prepare an assertive message and a strategy for a negative response.",
+            "Review what was agreed and identify an appropriate next step."
+          ],
+          "lesson_route": "lesson.html?task=4&module=4",
+          "photo": "assets/images/t4-supervisor-conversation.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=4&module=4",
+            "library_route": "presentations.html#task-4",
+            "pptx_path": "downloads/presentations/T04-M04-Plan-and-review-a-supervisor-conversation.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "RcGkHrPSzDc",
+            "title": "Try THIS the Next Time You Have an Uncomfortable Conversation | Simon Sinek",
+            "channel": "Simon Sinek",
+            "duration": "4:25",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=4&module=4",
+            "library_route": "video-library.html#task-4",
+            "watch_for": "What changes when the speaker starts with curiosity and a specific observation rather than accusation or a rehearsed conclusion?",
+            "follow_up": "Prepare an assertive opening, two clarifying questions, a response to disagreement and one written review point for a fictional priorities conversation.",
+            "non_video_fallback": "Use the simple notes and uncluttered meeting space in assets/images/t4-supervisor-conversation.png. Prepare facts, impact, reasonable request, privacy boundary and follow-up date.",
+            "boundary": "This is communication guidance, not a complaints, emergency or health procedure. Use the authorised pathway when the issue exceeds a routine supervisor conversation."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=4&module=4#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        }
+      ],
+      "presentation_library_route": "presentations.html#task-4",
+      "video_library_route": "video-library.html#task-4"
+    },
+    {
+      "id": 5,
+      "title": "Mastering document design",
+      "planned_hours": 45,
+      "units": [
+        {
+          "code": "BSBPEF301",
+          "title": "Organise personal work priorities"
+        },
+        {
+          "code": "BSBTEC301",
+          "title": "Design and produce business documents"
+        }
+      ],
+      "assessment_state": "Teaching program located; current student package not present — Teacher/RTO to confirm",
+      "task_route": "task.html?id=5",
+      "activity_route": "activities.html#task-5",
+      "modules": [
+        {
+          "id": 1,
+          "title": "Goals, KPIs and priorities",
+          "purpose": "Translate goals and performance expectations into a defensible order of work.",
+          "success_criteria": [
+            "Connect a work task to an objective or expected result.",
+            "Use deadline, impact, dependency, risk and effort to set priority.",
+            "Clarify competing expectations before committing to an unrealistic plan."
+          ],
+          "lesson_route": "lesson.html?task=5&module=1",
+          "photo": "assets/images/t5-goals-priorities.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=5&module=1",
+            "library_route": "presentations.html#task-5",
+            "pptx_path": "downloads/presentations/T05-M01-Goals-KPIs-and-priorities.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "0yru3l3kv_Y",
+            "title": "The golden rules of task management with Microsoft To Do",
+            "channel": "Microsoft 365",
+            "duration": "1:37",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=5&module=1",
+            "library_route": "video-library.html#task-5",
+            "watch_for": "Which habits separate a useful next action from an unstructured list, and how is priority made visible for review?",
+            "follow_up": "Rank the five fictional tasks by confirmed deadline, importance, dependency, risk and effort. Link the top two to a goal or performance expectation and identify one conflict for supervisor confirmation.",
+            "non_video_fallback": "Use the three task cards and weekly planner in assets/images/t5-goals-priorities.png. Add deadline, impact, dependency and risk to each before ranking them.",
+            "boundary": "A digital flag does not define a KPI or override an authorised priority. Interpret measures in context with quality, privacy and safety."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=5&module=1#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        },
+        {
+          "id": 2,
+          "title": "Digital work plans and contingencies",
+          "purpose": "Build and maintain a realistic digital work plan that can respond to change.",
+          "success_criteria": [
+            "Break a result into sequenced actions and milestones.",
+            "Identify resources, dependencies, risks and a proportionate contingency.",
+            "Update progress and communicate a change before it causes wider delay."
+          ],
+          "lesson_route": "lesson.html?task=5&module=2",
+          "photo": "assets/images/t5-work-plans.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=5&module=2",
+            "library_route": "presentations.html#task-5",
+            "pptx_path": "downloads/presentations/T05-M02-Digital-work-plans-and-contingencies.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "jwGQPWAihjQ",
+            "title": "Meet the new Microsoft Planner",
+            "channel": "Microsoft 365",
+            "duration": "4:27",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=5&module=2",
+            "library_route": "video-library.html#task-5",
+            "watch_for": "Which plan features expose ownership, sequence, status and dependencies to the people doing the work?",
+            "follow_up": "Build a compact five-action plan with owner, timing, standard, dependency, milestone, resource and review point. Add one disruption trigger, alternative and person to notify.",
+            "non_video_fallback": "Compare the matching screen and paper plan in assets/images/t5-work-plans.png. Identify what must be updated in both the shared record and direct communication when work changes.",
+            "boundary": "Planner and its AI features are examples only. Use the approved school platform; the worker remains responsible for checking priorities and communicating changes."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=5&module=2#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        },
+        {
+          "id": 3,
+          "title": "Performance, feedback and development",
+          "purpose": "Monitor expected and actual performance, seek feedback and turn it into a development action.",
+          "success_criteria": [
+            "Compare progress or quality with an agreed objective and standard.",
+            "Ask for specific, usable feedback and clarify its meaning.",
+            "Identify, complete and record an appropriate development action."
+          ],
+          "lesson_route": "lesson.html?task=5&module=3",
+          "photo": "assets/images/t5-performance-feedback.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=5&module=3",
+            "library_route": "presentations.html#task-5",
+            "pptx_path": "downloads/presentations/T05-M03-Performance-feedback-and-development.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "8jRfaM2l1iw",
+            "title": "Understanding How Feedback Works",
+            "channel": "UNSW Health",
+            "duration": "1:28",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=5&module=3",
+            "library_route": "video-library.html#task-5",
+            "watch_for": "How can feedback be treated as information about observable work rather than a verdict on the person?",
+            "follow_up": "For a late document with two source errors, write a specific feedback request, two causes worth checking and one development action with a later performance measure.",
+            "non_video_fallback": "Use assets/images/t5-performance-feedback.png. Turn the shared draft, open hand and note-taking into three feedback moves: evidence, question and agreed next action.",
+            "boundary": "This supports formative reflection; it is not a performance-management record or competency judgement."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=5&module=3#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        },
+        {
+          "id": 4,
+          "title": "Document purpose, layout and style",
+          "purpose": "Plan a business document’s structure and visual hierarchy before producing it.",
+          "success_criteria": [
+            "Match document type and content to purpose and audience.",
+            "Use hierarchy, alignment, spacing and consistency to aid reading.",
+            "Apply the current organisational style guide and clarify conflicts."
+          ],
+          "lesson_route": "lesson.html?task=5&module=4",
+          "photo": "assets/images/t5-document-design.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=5&module=4",
+            "library_route": "presentations.html#task-5",
+            "pptx_path": "downloads/presentations/T05-M04-Document-purpose-layout-and-style.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "aF9iHaIR0yE",
+            "title": "Making documents accessible | Microsoft 365",
+            "channel": "Microsoft 365",
+            "duration": "3:41",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=5&module=4",
+            "library_route": "video-library.html#task-5",
+            "watch_for": "Which built-in document choices improve navigation or understanding for more readers, and which problems are revealed only by an accessibility check?",
+            "follow_up": "Describe a one-page guide’s title, three sections, reading order, heading hierarchy, contrast or spacing choice and one accessibility check, explaining the reader benefit.",
+            "non_video_fallback": "Compare the two page layouts, pencil and ruler in assets/images/t5-document-design.png. Mark hierarchy, grouping, alignment, spacing and restrained emphasis before checking individual words.",
+            "boundary": "Use the current organisational style guide and approved template; clarify any conflict rather than privately overriding it."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=5&module=4#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        },
+        {
+          "id": 5,
+          "title": "Produce, proofread, store and present",
+          "purpose": "Produce and finalise a business document through a controlled quality-check and storage process.",
+          "success_criteria": [
+            "Use software functions efficiently while maintaining consistent design.",
+            "Proofread content, language, data, layout and task requirements in separate passes.",
+            "Name, store and present the final output through the approved method."
+          ],
+          "lesson_route": "lesson.html?task=5&module=5",
+          "photo": "assets/images/t5-proofread-store-present.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=5&module=5",
+            "library_route": "presentations.html#task-5",
+            "pptx_path": "downloads/presentations/T05-M05-Produce-proofread-store-and-present.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "xLLwZwndz3M",
+            "title": "Bring out your best writer with Microsoft Editor",
+            "channel": "Microsoft 365",
+            "duration": "1:44",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=5&module=5",
+            "library_route": "video-library.html#task-5",
+            "watch_for": "Which language issues can the digital editor flag, and which accuracy, layout, accessibility, naming and permission checks still require human judgement?",
+            "follow_up": "Build a finalisation checklist in passes: source/content, figures/names, language, layout/accessibility, received-file test, naming/storage and authorised distribution.",
+            "non_video_fallback": "Use the folder structure, version rows and access locks in assets/images/t5-proofread-store-present.png. Decide which file is controlled final and list the evidence needed before distribution.",
+            "boundary": "Editor suggestions do not prove factual accuracy or compliance. The approved source, template, storage and distribution process control."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=5&module=5#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        }
+      ],
+      "presentation_library_route": "presentations.html#task-5",
+      "video_library_route": "video-library.html#task-5"
+    },
+    {
+      "id": 6,
+      "title": "Sharing is caring",
+      "planned_hours": 45,
+      "units": [
+        {
+          "code": "BSBSUS211",
+          "title": "Participate in sustainable work practices"
+        },
+        {
+          "code": "BSBTWK301",
+          "title": "Use inclusive work practices"
+        },
+        {
+          "code": "BSBTEC303",
+          "title": "Create electronic presentations"
+        }
+      ],
+      "assessment_state": "Teaching program located; current student package not present — Teacher/RTO to confirm",
+      "task_route": "task.html?id=6",
+      "activity_route": "activities.html#task-6",
+      "modules": [
+        {
+          "id": 1,
+          "title": "Sustainability foundations",
+          "purpose": "Recognise environmental, economic and social sustainability in ordinary business work.",
+          "success_criteria": [
+            "Give workplace examples of environmental, economic and social considerations.",
+            "Connect everyday actions to resource use, waste, cost and people.",
+            "Work within organisational requirements and your own authority."
+          ],
+          "lesson_route": "lesson.html?task=6&module=1",
+          "photo": "assets/images/t6-sustainability-foundations.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=6&module=1",
+            "library_route": "presentations.html#task-6",
+            "pptx_path": "downloads/presentations/T06-M01-Sustainability-foundations.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "zx04Kl8y4dE",
+            "title": "What is Sustainability",
+            "channel": "UCLA",
+            "duration": "3:06",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=6&module=1",
+            "library_route": "video-library.html#task-6",
+            "watch_for": "Which definitions of sustainability extend beyond a single environmental label, and where might environmental, economic and social considerations pull in different directions?",
+            "follow_up": "Analyse one fictional office purchase across environmental, economic and social effects. Identify a trade-off, a missing fact and the person or process that authorises the decision.",
+            "non_video_fallback": "Use assets/images/t6-sustainability-foundations.png to separate direct evidence of waste from assumptions, then nominate environmental, economic and social information to collect.",
+            "boundary": "The UCLA clip provides a concept frame, not Australian legal or regulator requirements. Current official and local sources control those claims."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=6&module=1#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        },
+        {
+          "id": 2,
+          "title": "Measure resource use and inefficiency",
+          "purpose": "Collect and organise resource-use information to identify patterns and possible inefficiency.",
+          "success_criteria": [
+            "Define a consistent measure, unit and time period.",
+            "Check data quality before comparing results.",
+            "Describe a pattern without overstating cause."
+          ],
+          "lesson_route": "lesson.html?task=6&module=2",
+          "photo": "assets/images/t6-resource-measurement.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=6&module=2",
+            "library_route": "presentations.html#task-6",
+            "pptx_path": "downloads/presentations/T06-M02-Measure-resource-use-and-inefficiency.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "WW4UzQKBK4o",
+            "title": "NSW EPA Bin Trim Program: Shiny Brew",
+            "channel": "NSW Environment Protection Authority",
+            "duration": "2:29",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=6&module=2",
+            "library_route": "video-library.html#task-6",
+            "watch_for": "What did the business need to observe or measure before it could divert waste, and what result could be checked after the change?",
+            "follow_up": "Design a six-week office-resource baseline with measure, unit, source, collection frequency, data-quality check, privacy boundary and chart. State one cause the chart cannot prove.",
+            "non_video_fallback": "Use assets/images/t6-resource-measurement.png. Define exactly what could be counted, the unit and period, then note one condition that could distort comparison.",
+            "boundary": "The café case is an analogous NSW business example. Do not copy food-waste processes into the school; transfer only the measure–change–review reasoning."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=6&module=2#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        },
+        {
+          "id": 3,
+          "title": "Improvement proposals and reporting",
+          "purpose": "Prepare a bounded sustainability improvement proposal and report it through the approved process.",
+          "success_criteria": [
+            "State the problem using evidence and an appropriately cautious claim.",
+            "Propose an action within scope, with responsibility and resources.",
+            "Define a review measure, time point and reporting route."
+          ],
+          "lesson_route": "lesson.html?task=6&module=3",
+          "photo": "assets/images/t6-improvement-proposal.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=6&module=3",
+            "library_route": "presentations.html#task-6",
+            "pptx_path": "downloads/presentations/T06-M03-Improvement-proposals-and-reporting.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "WW4UzQKBK4o",
+            "title": "NSW EPA Bin Trim Program: Shiny Brew",
+            "channel": "NSW Environment Protection Authority",
+            "duration": "2:29",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=6&module=3",
+            "library_route": "video-library.html#task-6",
+            "watch_for": "How does the case connect an observed waste problem, a bounded change and a result, rather than relying on a general claim that recycling is good?",
+            "follow_up": "Write a one-paragraph office pilot proposal with baseline, action, affected people, approval, one risk, two success measures and a review date.",
+            "non_video_fallback": "Use the equal-participation meeting in assets/images/t6-improvement-proposal.png. Assign the evidence, affected-worker feedback, approval and review questions to the discussion.",
+            "boundary": "Immediate hazards or non-compliance use the current reporting process and must not be hidden inside an efficiency proposal."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=6&module=3#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        },
+        {
+          "id": 4,
+          "title": "Inclusive work practices",
+          "purpose": "Contribute to inclusive work and respectful reasonable adjustments within current organisational and legal requirements.",
+          "success_criteria": [
+            "Recognise barriers created by process, environment, language or assumptions.",
+            "Adjust routine communication and work practices respectfully.",
+            "Use the approved process for reasonable adjustments or unresolved concerns."
+          ],
+          "lesson_route": "lesson.html?task=6&module=4",
+          "photo": "assets/images/t6-inclusive-practice.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=6&module=4",
+            "library_route": "presentations.html#task-6",
+            "pptx_path": "downloads/presentations/T06-M04-Inclusive-work-practices.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "bBQOUOfXp_Q",
+            "title": "IncludeAbility - What does an effective reasonable adjustments policy look like?",
+            "channel": "Australian Human Rights Commission",
+            "duration": "1:47",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=6&module=4",
+            "library_route": "video-library.html#task-6",
+            "watch_for": "What features make an adjustment policy usable, respectful and reviewable rather than leaving the worker to negotiate alone?",
+            "follow_up": "Audit a fictional team meeting for preparation, participation, materials and follow-up barriers. Propose four changes and mark which one needs formal authorisation.",
+            "non_video_fallback": "Use assets/images/t6-inclusive-practice.png. Identify the workstation changes and explain why the employee should guide the need, fit and review of each adjustment.",
+            "boundary": "Use current organisational and legal guidance. Protect privacy, ask rather than assume and follow the approved formal-adjustment process."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=6&module=4#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        },
+        {
+          "id": 5,
+          "title": "Accessible electronic presentations",
+          "purpose": "Plan, create, check and finalise an electronic presentation that supports the audience and task.",
+          "success_criteria": [
+            "Set purpose, audience, message and sequence before choosing a slide design.",
+            "Use readable hierarchy, contrast, meaningful visuals and accessible media.",
+            "Test the delivered file, links, notes and alternative format."
+          ],
+          "lesson_route": "lesson.html?task=6&module=5",
+          "photo": "assets/images/t6-accessible-presentations.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=6&module=5",
+            "library_route": "presentations.html#task-6",
+            "pptx_path": "downloads/presentations/T06-M05-Accessible-electronic-presentations.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "ar6MfnGJbk0",
+            "title": "How to create accessible PowerPoint presentations | Microsoft",
+            "channel": "Microsoft Helps",
+            "duration": "2:05",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=6&module=5",
+            "library_route": "video-library.html#task-6",
+            "watch_for": "Which slide features support people using screen readers or relying on clear visual structure, and which checks belong before final delivery?",
+            "follow_up": "Storyboard six slides with purpose, pathway, three ideas and next action. Give each a visual job, accessible support and a test in the real delivery environment.",
+            "non_video_fallback": "Use assets/images/t6-accessible-presentations.png to identify display, sight-line and caption barriers, then add reading order, contrast, alt text and an accessible alternative.",
+            "boundary": "Use captions or transcripts and the approved school accessibility process. A checker supports, but does not replace, testing with the real audience and output."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=6&module=5#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        }
+      ],
+      "presentation_library_route": "presentations.html#task-6",
+      "video_library_route": "video-library.html#task-6"
+    },
+    {
+      "id": 7,
+      "title": "Thinking critically",
+      "planned_hours": 35,
+      "units": [
+        {
+          "code": "BSBCRT311",
+          "title": "Apply critical thinking skills in a team environment"
+        },
+        {
+          "code": "BSBOPS301",
+          "title": "Maintain business resources"
+        }
+      ],
+      "assessment_state": "Teaching program located; current student package not present — Teacher/RTO to confirm",
+      "task_route": "task.html?id=7",
+      "activity_route": "activities.html#task-7",
+      "modules": [
+        {
+          "id": 1,
+          "title": "Define the problem and consult stakeholders",
+          "purpose": "Frame a workplace problem within team roles and gather relevant stakeholder perspectives.",
+          "success_criteria": [
+            "Write a neutral problem statement with scope and impact.",
+            "Develop open, clarifying and evidence-seeking questions.",
+            "Consult relevant stakeholders without promising an outcome outside authority."
+          ],
+          "lesson_route": "lesson.html?task=7&module=1",
+          "photo": "assets/images/t7-define-problem.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=7&module=1",
+            "library_route": "presentations.html#task-7",
+            "pptx_path": "downloads/presentations/T07-M01-Define-the-problem-and-consult-stakeholders.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "Gy5nJntmv5k",
+            "title": "PHIRES Step 2: Consultation with stakeholders",
+            "channel": "WorkSafe Victoria",
+            "duration": "3:50",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=7&module=1",
+            "library_route": "video-library.html#task-7",
+            "watch_for": "Whose work or experience should shape the problem definition, and what evidence-gathering method could reveal a perspective the team has missed?",
+            "follow_up": "Write a neutral problem statement and six stakeholder questions: two open, two clarifying and two evidence-seeking. Identify one boundary the team cannot decide alone.",
+            "non_video_fallback": "Use assets/images/t7-define-problem.png to list visible evidence-gathering methods, then add one absent stakeholder and one question that tests an assumed cause.",
+            "boundary": "PHIRES is a WorkSafe Victoria psychosocial-hazard process. Transfer the consultation method only; use the current authorised framework for the actual business problem."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=7&module=1#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        },
+        {
+          "id": 2,
+          "title": "Generate and evaluate solutions",
+          "purpose": "Generate more than one solution and compare options against agreed evidence-based criteria.",
+          "success_criteria": [
+            "Use team knowledge and a deliberate creative-thinking method to produce options.",
+            "Define criteria and weights that reflect the problem and constraints.",
+            "Test assumptions, trade-offs and risks before recommending an option."
+          ],
+          "lesson_route": "lesson.html?task=7&module=2",
+          "photo": "assets/images/t7-evaluate-solutions.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=7&module=2",
+            "library_route": "presentations.html#task-7",
+            "pptx_path": "downloads/presentations/T07-M02-Generate-and-evaluate-solutions.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "xO7xJ1sTyPI",
+            "title": "Decision Matrix Analysis: How to Make a Good Decision by Weighing Up Different Factors",
+            "channel": "Mindtools Kineo",
+            "duration": "2:04",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=7&module=2",
+            "library_route": "video-library.html#task-7",
+            "watch_for": "How are options, criteria and weights made visible, and why does the highest total still depend on evidence and judgement?",
+            "follow_up": "Generate three communication-delay solutions, define and weight five criteria, score the options, explain one uncertain score and name evidence or a pilot that would improve confidence.",
+            "non_video_fallback": "Use the criteria cards, tokens and abstract matrix in assets/images/t7-evaluate-solutions.png. Define each criterion before weighting and record one assumption behind a score.",
+            "boundary": "A matrix structures comparison; it does not grant approval authority or turn assumptions into facts."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=7&module=2#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        },
+        {
+          "id": 3,
+          "title": "Present, challenge and review a solution",
+          "purpose": "Present a reasoned recommendation, respond to challenge and improve the team’s thinking process.",
+          "success_criteria": [
+            "Explain how evidence and criteria led to the recommendation.",
+            "Respond to questions honestly, including uncertainty and boundaries.",
+            "Use feedback to improve the solution and the team’s future process."
+          ],
+          "lesson_route": "lesson.html?task=7&module=3",
+          "photo": "assets/images/t7-present-review.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=7&module=3",
+            "library_route": "presentations.html#task-7",
+            "pptx_path": "downloads/presentations/T07-M03-Present-challenge-and-review-a-solution.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "8jRfaM2l1iw",
+            "title": "Understanding How Feedback Works",
+            "channel": "UNSW Health",
+            "duration": "1:28",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=7&module=3",
+            "library_route": "video-library.html#task-7",
+            "watch_for": "What mindset allows feedback or challenge to test the work while keeping the response evidence-based and open to revision?",
+            "follow_up": "Prepare a two-minute recommendation with evidence, options, criteria, solution, risk, implementation condition and review measure. Add one honest response to a challenging question you cannot yet answer fully.",
+            "non_video_fallback": "Use assets/images/t7-present-review.png. Identify the evidence the presenter needs, the stakeholder challenge to record and the condition that could trigger revision.",
+            "boundary": "Feedback supports review; it does not replace the authorised decision maker or justify invented certainty."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=7&module=3#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        },
+        {
+          "id": 4,
+          "title": "Forecast and monitor business resources",
+          "purpose": "Forecast, acquire, store, allocate and monitor resources through current organisational requirements.",
+          "success_criteria": [
+            "Estimate resource need from planned activity, existing stock and lead time.",
+            "Compare supplier or acquisition options against approved criteria.",
+            "Maintain accurate storage, allocation and usage records and investigate variance."
+          ],
+          "lesson_route": "lesson.html?task=7&module=4",
+          "photo": "assets/images/t7-business-resources.png",
+          "check_count": 2,
+          "has_capstone_prompt": true,
+          "presentation": {
+            "state": "mapped",
+            "slide_count": 8,
+            "web_route": "presentation.html?task=7&module=4",
+            "library_route": "presentations.html#task-7",
+            "pptx_path": "downloads/presentations/T07-M04-Forecast-and-monitor-business-resources.pptx",
+            "pptx_present_at_program_build": true,
+            "editable": true,
+            "presenter_notes": true
+          },
+          "media": {
+            "state": "matched",
+            "video_id": "82keUzZN5o0",
+            "title": "Managing inventory in a disrupted Supply Chain | CIPS",
+            "channel": "CIPS",
+            "duration": "4:00",
+            "validation_date": "2026-08-25",
+            "lesson_route": "lesson.html?task=7&module=4",
+            "library_route": "video-library.html#task-7",
+            "watch_for": "Which demand, supply, lead-time or disruption factors change an inventory decision, and what risk comes from carrying too little or too much?",
+            "follow_up": "Forecast a consumable for four office events using activity, current stock, expected use, safety margin and lead time. Compare two suppliers and state how issue, return and variance records will be checked.",
+            "non_video_fallback": "Use the trend lines, calendar cards and office supplies in assets/images/t7-business-resources.png. Separate historical evidence, known future timing and assumptions before calculating need.",
+            "boundary": "The CIPS clip uses disrupted-supply-chain examples, including dated COVID-19 and Brexit context. Use the forecasting and inventory principles only; current local purchasing rules control."
+          },
+          "formative_evidence": {
+            "state": "mapped",
+            "process": [
+              "Read",
+              "Select",
+              "Explain",
+              "Check"
+            ],
+            "fields": [
+              "Context or source",
+              "Decision, action or evidence selected",
+              "Explanation and justification",
+              "Result, feedback and next step"
+            ],
+            "quality_checks": [
+              "own reasoning",
+              "specific workplace reason/result",
+              "assessment boundary preserved"
+            ],
+            "lesson_route": "lesson.html?task=7&module=4#capstone",
+            "learning_record_route": "learning-record.html",
+            "assessment_state": "formative learning evidence only; not an RTO submission or competency decision"
+          }
+        }
+      ],
+      "presentation_library_route": "presentations.html#task-7",
+      "video_library_route": "video-library.html#task-7"
+    }
+  ],
+  "confirmations": [
+    "Confirm the approved Evidence Central or RTO destination for each formal task.",
+    "Obtain current Student Packages and exact formal assessment structure for Tasks 5–7.",
+    "Replace or correct the assessment schedule containing copied Hospitality Operations text and blank timing fields.",
+    "Correct the copied software/data overviews in Teaching Programs 2 and 3.",
+    "Confirm local dates, weeks, Task 4 sequence and assessment readiness arrangements.",
+    "Confirm why the local plan lists 14 units while BSB30120 packaging requires 13.",
+    "Confirm the current PPG policy manual, EAP route, style guide, job descriptions, templates and WHS forms.",
+    "Confirm fees, equipment, software, supervision, adjustments, work placement and assessor arrangements.",
+    "Correct Task 7’s old template/version and core/elective wording.",
+    "Correct typographical dates in the local Programming Overview and decide whether it extends beyond Task 1.",
+    "Confirm publication rights for each controlled RTO and school file; the candidate links rather than republishes by default.",
+    "Record teacher sign-off for all generated visuals, fictional scenarios, controlled links and Task 5–7 learning routes."
+  ],
+  "site_mapping": {
+    "home": "index.html",
+    "tasks": "task.html?id=<1-7>",
+    "modules": "lesson.html?task=<1-7>&module=<1-5>",
+    "activities": "activities.html#task-<1-7>",
+    "record": "learning-record.html",
+    "resources": "resources.html",
+    "teacher": "teacher.html",
+    "presentations": "presentations.html#task-<1-7>",
+    "presentation": "presentation.html?task=<1-7>&module=<1-5>",
+    "presentation_downloads": "downloads/presentations/T<01-07>-M<01-05>-<module-title>.pptx",
+    "videos": "video-library.html#task-<1-7>",
+    "module_evidence": "lesson.html?task=<1-7>&module=<1-5>#capstone"
+  },
+  "delivery_ledger": [
+    {
+      "task_id": 1,
+      "planned_hours": 25,
+      "actual_hours": null,
+      "trainer_notes": null
+    },
+    {
+      "task_id": 2,
+      "planned_hours": 40,
+      "actual_hours": null,
+      "trainer_notes": null
+    },
+    {
+      "task_id": 3,
+      "planned_hours": 40,
+      "actual_hours": null,
+      "trainer_notes": null
+    },
+    {
+      "task_id": 4,
+      "planned_hours": 10,
+      "actual_hours": null,
+      "trainer_notes": null
+    },
+    {
+      "task_id": 5,
+      "planned_hours": 45,
+      "actual_hours": null,
+      "trainer_notes": null
+    },
+    {
+      "task_id": 6,
+      "planned_hours": 45,
+      "actual_hours": null,
+      "trainer_notes": null
+    },
+    {
+      "task_id": 7,
+      "planned_hours": 35,
+      "actual_hours": null,
+      "trainer_notes": null
+    }
+  ],
+  "file": {
+    "path": "downloads/Business-Services-Supplementary-Delivery-Program.docx",
+    "sha256": "69b14abd33036342de748484d98dbf05d8c787e425b74e4f3d9f280947e845a1",
+    "accessibility_audit": {
+      "high": 0,
+      "medium": 0,
+      "low": 0
+    },
+    "rendered_page_count": 25,
+    "rendered_inspection": "PASS"
+  },
+  "cohort": "2026–2027",
+  "rto_context": "NSW Department of Education RTO 90333",
+  "framework": "NESA Business Services Curriculum Framework, BSBv8.1 basis for 2026 HSC and beyond",
+  "qualification": "BSB30120 Certificate III in Business",
+  "authority_state": {
+    "supplementary_learning": "source-bound and mapped",
+    "formal_assessment": "current RTO package and trainer/assessor directions control",
+    "competency_judgement": "RTO/assessor controlled",
+    "teacher_rto_confirm_count": 12
+  },
+  "module_package_summary": {
+    "module_count": 30,
+    "presentation_packages": 30,
+    "slides_per_module": 8,
+    "expected_pptx_files": 30,
+    "pptx_files_present_at_program_build": 30,
+    "matched_video_modules": 29,
+    "honest_gap_equivalents": 1,
+    "four_part_evidence_modules": 30,
+    "evidence_process": [
+      "Read",
+      "Select",
+      "Explain",
+      "Check"
+    ]
+  },
+  "teacher_rto_to_confirm": [
+    {
+      "id": "TTC-01",
+      "decision": "Confirm the approved Evidence Central or RTO destination for each formal task.",
+      "owner": "Teacher/RTO",
+      "status": "open"
+    },
+    {
+      "id": "TTC-02",
+      "decision": "Obtain current Student Packages and exact formal assessment structure for Tasks 5–7.",
+      "owner": "Teacher/RTO",
+      "status": "open"
+    },
+    {
+      "id": "TTC-03",
+      "decision": "Replace or correct the assessment schedule containing copied Hospitality Operations text and blank timing fields.",
+      "owner": "Teacher/RTO",
+      "status": "open"
+    },
+    {
+      "id": "TTC-04",
+      "decision": "Correct the copied software/data overviews in Teaching Programs 2 and 3.",
+      "owner": "Teacher/RTO",
+      "status": "open"
+    },
+    {
+      "id": "TTC-05",
+      "decision": "Confirm local dates, weeks, Task 4 sequence and assessment readiness arrangements.",
+      "owner": "Teacher/RTO",
+      "status": "open"
+    },
+    {
+      "id": "TTC-06",
+      "decision": "Confirm why the local plan lists 14 units while BSB30120 packaging requires 13.",
+      "owner": "Teacher/RTO",
+      "status": "open"
+    },
+    {
+      "id": "TTC-07",
+      "decision": "Confirm the current PPG policy manual, EAP route, style guide, job descriptions, templates and WHS forms.",
+      "owner": "Teacher/RTO",
+      "status": "open"
+    },
+    {
+      "id": "TTC-08",
+      "decision": "Confirm fees, equipment, software, supervision, adjustments, work placement and assessor arrangements.",
+      "owner": "Teacher/RTO",
+      "status": "open"
+    },
+    {
+      "id": "TTC-09",
+      "decision": "Correct Task 7’s old template/version and core/elective wording.",
+      "owner": "Teacher/RTO",
+      "status": "open"
+    },
+    {
+      "id": "TTC-10",
+      "decision": "Correct typographical dates in the local Programming Overview and decide whether it extends beyond Task 1.",
+      "owner": "Teacher/RTO",
+      "status": "open"
+    },
+    {
+      "id": "TTC-11",
+      "decision": "Confirm publication rights for each controlled RTO and school file; the candidate links rather than republishes by default.",
+      "owner": "Teacher/RTO",
+      "status": "open"
+    },
+    {
+      "id": "TTC-12",
+      "decision": "Record teacher sign-off for all generated visuals, fictional scenarios, controlled links and Task 5–7 learning routes.",
+      "owner": "Teacher/RTO",
+      "status": "open"
+    }
+  ],
+  "files": [
+    {
+      "path": "downloads/Business-Services-Supplementary-Delivery-Program.docx",
+      "sha256": "69b14abd33036342de748484d98dbf05d8c787e425b74e4f3d9f280947e845a1",
+      "role": "editable teacher delivery program"
+    }
+  ]
+}

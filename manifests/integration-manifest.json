@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "build_id": "bsb30120-supplementary-2026-08-25-v2",
+  "generated_at": "2026-08-24T19:43:58.858Z",
+  "state": "NETWORK_ALIGNED_LOCAL_ACCEPTED",
+  "release_state": {
+    "local_preparation": "complete",
+    "repository": "stevencowell/BSB30120-Business-Services",
+    "branch": "main",
+    "pages_source": "main:/",
+    "live_url": "https://stevencowell.github.io/BSB30120-Business-Services/",
+    "committed": false,
+    "pushed": false,
+    "deployed": false,
+    "classroom_posted": false,
+    "live_verified": false,
+    "public_release_authority": true,
+    "public_release_authority_date": "2026-08-25",
+    "authority_source": "Steve's explicit instruction in this task",
+    "state": "NETWORK_ALIGNED_LOCAL_ACCEPTED"
+  },
+  "gates": {
+    "source_map": "PASS_WITH_VISIBLE_CONFIRMATIONS",
+    "foundation": "PASS",
+    "teacher_program": "30_MODULES_MAPPED_25_PAGES_RENDERED_PASS",
+    "learning_modules": "30_OF_30",
+    "knowledge_checks": "60_WITH_ANSWER_SPECIFIC_FEEDBACK",
+    "purposeful_visuals": "30_OF_30",
+    "presentations": "30_WEB_AND_30_EDITABLE_PPTX_240_SLIDES",
+    "videos": "29_MATCHED_1_HONEST_EQUIVALENT_26_UNIQUE_VALIDATED",
+    "structured_evidence": "30_CONTEXT_DECISION_REASONING_RESULT_BUILDERS",
+    "applied_activities": "7_OF_7",
+    "learning_record": "BACKUP_RESTORE_PRINT_RESET_AND_LEGACY_COMPATIBILITY",
+    "assessment_support": "CONTROLLED_LINK_AND_ORIENTATION_ONLY",
+    "technical_qa": "PASS_148_ROUTE_WIDTH_CASES_480_SLIDE_MEASUREMENTS_INTERACTIONS",
+    "content_audit": "PASS_INDEPENDENT_V2_AUDIT",
+    "visual_audit": "PASS_INDEPENDENT_V2_AUDIT",
+    "acceptance": "PASS_FROZEN_V2_CANDIDATE",
+    "network_parity": "ACCEPT_HOSPITALITY_BENCHMARK_COMMIT_D679D88497ABB5575105C172CEC43BBA58F05535",
+    "release": "AUTHORISED_PENDING_STAGE_17"
+  }
+}

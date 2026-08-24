@@ -1,0 +1,22 @@
+{
+  "schema_version": "2.0",
+  "build_id": "bsb30120-supplementary-2026-08-25-v2",
+  "generated_at": "2026-08-24T19:43:58.858Z",
+  "route": "learning-record.html",
+  "state": "STRUCTURED_DEVICE_LOCAL_RECORD",
+  "includes": [
+    "four-part module evidence",
+    "video or media response",
+    "knowledge-check state",
+    "review marker",
+    "task applied-learning records"
+  ],
+  "controls": [
+    "JSON backup",
+    "validated restore",
+    "print/save PDF",
+    "confirmed reset"
+  ],
+  "privacy": "No server submission, account upload or learner-data collection. Work remains in this browser unless the student exports it.",
+  "assessment_boundary": "Organises formative learning only and does not submit evidence or prove competence."
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "2.0",
+  "build_id": "bsb30120-supplementary-2026-08-25-v2",
+  "generated_at": "2026-08-24T20:14:22.5035825Z",
+  "stage": 24,
+  "result": "ACCEPT",
+  "state": "Network aligned - local accepted",
+  "auditor": "independent acceptance subagent",
+  "candidate_payload_sha256": "4ca190081ba6218d0ebee99048a0afbc8019df997e6cdfe3cb6d658a23634faa",
+  "payload_files": 103,
+  "payload_bytes": 126708243,
+  "benchmark": {
+    "primary_site": "SIT20322 Hospitality",
+    "primary_commit": "d679d88497abb5575105c172cec43bba58f05535",
+    "primary_url": "https://stevencowell.github.io/SIT20322-Hospitality/",
+    "supporting_sites": [
+      "https://stevencowell.github.io/CPC20220-Construction-Pathways/",
+      "https://stevencowell.github.io/MEM10119-Engineering/"
+    ],
+    "alignment_model": "Hospitality complete learning-package depth, Construction realistic visual density and Manufacturing practice volume, adapted to the Business Services source and assessment boundary."
+  },
+  "bound_gate_reports": {
+    "stage_14_content_audit_sha256": "7de4dad728d037eba6e0b8cb50768577d7ec818a4db1508b60a26c3b00032810",
+    "stage_15_visual_audit_sha256": "e003715bbc4fd656b6f78fa1674f6b42843f2182e566b672495db8a611f06fc7",
+    "technical_qa_sha256": "d762792915682e4c67cd1aa2a8e8db431f5cd1d3bee7542564360a95e9bf194",
+    "isolated_runtime_acceptance_sha256": "4414dc66d1990c70de3f0a23cf380a2154c70dc6dcc75f6caf625ca3ae22e5a0"
+  },
+  "parity_gates": {
+    "module_packages": "30_OF_30_COMPLETE",
+    "eight_slide_web_decks": "30_OF_30",
+    "editable_powerpoints": "30_OF_30_240_SLIDES",
+    "realistic_workplace_visuals": "30_OF_30_DISTINCT",
+    "matched_video_or_honest_equivalent": "29_PLUS_1",
+    "four_stage_formative_evidence": "30_CONTEXT_DECISION_REASONING_RESULT_BUILDERS",
+    "applied_learning_activities": "7_DISTINCT_TASK_LINKED_MECHANICS",
+    "whole_course_learning_record": "SAVE_RESUME_BACKUP_RESTORE_PRINT_RESET_PASS",
+    "teacher_program": "25_PAGES_30_MODULES",
+    "network_navigation_and_exact_390_experience": "PASS"
+  },
+  "teacher_rto_confirmations_preserved": 12,
+  "assessment_boundary": "Supplementary learning only; current RTO tasks, assessor directions and authorised systems control formal evidence, submission and competency decisions.",
+  "release_rejecting_findings": [],
+  "release_state": {
+    "local_preparation": "complete",
+    "repository": "stevencowell/BSB30120-Business-Services",
+    "branch": "main",
+    "pages_source": "main:/",
+    "live_url": "https://stevencowell.github.io/BSB30120-Business-Services/",
+    "committed": false,
+    "pushed": false,
+    "deployed": false,
+    "classroom_posted": false,
+    "live_verified": false,
+    "public_release_authority": true,
+    "public_release_authority_date": "2026-08-25",
+    "authority_source": "Steve's explicit instruction in this task",
+    "state": "NETWORK_ALIGNED_LOCAL_ACCEPTED"
+  },
+  "publication_boundary": "Stage 24 acceptance did not publish or change the Main Menu."
+}

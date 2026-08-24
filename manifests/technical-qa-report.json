@@ -1,0 +1,80 @@
+{
+  "schema_version": "2.0",
+  "build_id": "bsb30120-supplementary-2026-08-25-v2",
+  "tested_payload_sha256": "4ca190081ba6218d0ebee99048a0afbc8019df997e6cdfe3cb6d658a23634faa",
+  "result": "PASS",
+  "files": {
+    "app_js": {
+      "path": "assets/js/app.js",
+      "bytes": 77378,
+      "sha256": "7db79ffe6893260b0da8d58f9c20a03d5c76ab42f00892a8984a30f3a2591911"
+    },
+    "site_css": {
+      "path": "assets/css/site.css",
+      "bytes": 24344,
+      "sha256": "e3cb5b4bb6746933f965e5969b12031f191839451da1fc54a61d4d0dbe8072c0"
+    },
+    "delivery_program": {
+      "path": "downloads/Business-Services-Supplementary-Delivery-Program.docx",
+      "bytes": 61037,
+      "sha256": "69b14abd33036342de748484d98dbf05d8c787e425b74e4f3d9f280947e845a1"
+    }
+  },
+  "route_and_responsive_qa": {
+    "routesExpected": 148,
+    "routesChecked": 148,
+    "routeFailures": 0,
+    "consoleErrors": 0,
+    "failedResponses": 0,
+    "interactionFailures": [],
+    "presentationLibrary": "30_WEB_30_PPTX",
+    "videoLibrary": "29_MATCHED_1_GAP"
+  },
+  "interactions": {
+    "noRemoteVideoRequestBeforeAction": true,
+    "privacyEnhancedIframe": true,
+    "videoEscapeCloses": true,
+    "structuredEvidencePersists": true,
+    "learningRecordShowsFourStages": true,
+    "deckKeyboardAndControls": true,
+    "mobileDeckNavigationRepositionsSlide": true,
+    "mobileDeckKeyboardRepositionsSlide": true
+  },
+  "libraries": {
+    "presentationWebLinks": 30,
+    "powerPointLinks": 30,
+    "videoLoadButtons": 29,
+    "videoGapCards": 1
+  },
+  "web_decks": {
+    "measurements": 480,
+    "desktop_slides": 240,
+    "exact_390_slides": 240,
+    "overflow_failures": 0,
+    "console_errors": 0,
+    "printed_pages_rendered_and_inspected": 8
+  },
+  "powerpoint_qa": {
+    "decks": 30,
+    "slides": 240,
+    "powerpoint_com_open": "30_OF_30",
+    "source_notes": "240_OF_240",
+    "image_minimum": "1_PER_DECK",
+    "visual_montage_inspection": "240_OF_240"
+  },
+  "media_qa": {
+    "watchPage": "Each selected YouTube watch page returned player status OK with playableInEmbed true.",
+    "privacyEnhancedPlayer": "Each youtube-nocookie.com/embed/<id> route returned HTTP 200.",
+    "thumbnail": "Each official i.ytimg.com/vi/<id>/hqdefault.jpg route returned HTTP 200. Download and inspect the local copy during integration.",
+    "availability": "Player metadata reported 249 available countries for each selected clip.",
+    "implementationBoundary": "No iframe before learner action; use a local official thumbnail, click-to-load privacy-enhanced player, Close/Stop, Escape focus return and Open in YouTube fallback. No autoplay."
+  },
+  "teacher_program": {
+    "rendered_pages": 25,
+    "accessibility_high": 0,
+    "accessibility_medium": 0,
+    "accessibility_low": 0,
+    "visual_inspection": "PASS"
+  },
+  "public_qa_artifacts_excluded": "30_PPTX_INSPECT_NDJSON_MOVED_TO_WORK"
+}

@@ -1,0 +1,908 @@
+{
+  "schema_version": "2.0",
+  "build_id": "bsb30120-supplementary-2026-08-25-v2",
+  "frozen_at": "2026-08-24T19:43:58.858Z",
+  "course": {
+    "id": "bsb30120-supplementary",
+    "title": "Business Services",
+    "qualification": "BSB30120 Certificate III in Business",
+    "cohort": "2026–2027",
+    "rto": "NSW Department of Education RTO 90333",
+    "planned_hours": 240,
+    "work_placement_minimum_hours": 70
+  },
+  "authority_order": [
+    "Current RTO student assessment packages control formal assessment.",
+    "training.gov.au controls qualification and unit identity.",
+    "Current NESA Business Services Framework controls HSC relationships.",
+    "RTO TAS, schedule, descriptor and teaching programs control local delivery subject to recorded defects.",
+    "School Classroom, Drive and local planning documents control the sequence actually taught and resource destinations.",
+    "The website remains supplementary, formative and answer-neutral."
+  ],
+  "official_online_sources": [
+    {
+      "id": "NESA-BSV-2026",
+      "title": "Business Services Curriculum Framework",
+      "url": "https://www.nsw.gov.au/education-and-training/nesa/curriculum/vet/stage-6-industry-curriculum-frameworks/business-services",
+      "access": "public",
+      "authority_domain": "Framework, HSC relationship and work placement",
+      "verified": "2026-08-24"
+    },
+    {
+      "id": "NESA-NOTICE-2-26",
+      "title": "Minor update to Stage 6 VET syllabuses",
+      "url": "https://www.nsw.gov.au/education-and-training/nesa/news/all/updated-syllabuses-for-business-services-hospitality-human-services",
+      "access": "public",
+      "authority_domain": "BSBv8.1 update effective 23 January 2026",
+      "verified": "2026-08-24"
+    },
+    {
+      "id": "TGA-BSB30120-R2",
+      "title": "BSB30120 Certificate III in Business, Release 2",
+      "url": "https://training.gov.au/Training/Details/BSB30120",
+      "access": "public",
+      "authority_domain": "Qualification and unit identity",
+      "verified": "2026-08-24"
+    }
+  ],
+  "rto_sources": [
+    {
+      "id": "RTO-CIG",
+      "filename": "RTO_2026-2026_Busi_BSB30120_Course Information Guide.docx",
+      "expected_sha256": "47851898e0c609c0cba92a4172349436baadc794cfdfb1a17ce27f944e403ef9",
+      "actual_sha256": "47851898e0c609c0cba92a4172349436baadc794cfdfb1a17ce27f944e403ef9",
+      "digest_verified": true,
+      "access": "controlled student/staff",
+      "use": "Orientation only; do not republish",
+      "republished": false
+    },
+    {
+      "id": "RTO-TAS",
+      "filename": "RTO_2026-2027_Busi_BSB30120_TAS_2U2.docx",
+      "expected_sha256": "20d869234b0cf09fdd56f40108d1adb99113ef1b76a06f38dcfaefe1e184fb53",
+      "actual_sha256": "20d869234b0cf09fdd56f40108d1adb99113ef1b76a06f38dcfaefe1e184fb53",
+      "digest_verified": true,
+      "access": "staff",
+      "use": "Course and unit plan",
+      "republished": false
+    },
+    {
+      "id": "RTO-AS",
+      "filename": "RTO_2026-2027_Busi_BSB30120_Assessment Schedule_2U2.docx",
+      "expected_sha256": "273443a4eb94b1675d98fb652a1447342afc744b6c983e7046713d413824b0c6",
+      "actual_sha256": "273443a4eb94b1675d98fb652a1447342afc744b6c983e7046713d413824b0c6",
+      "digest_verified": true,
+      "access": "controlled",
+      "use": "Task/unit method map; source defect recorded",
+      "republished": false
+    },
+    {
+      "id": "RTO-SP1",
+      "filename": "RTO_2026-2027_Busi_BSB30120_Student Package_Task 1.docx",
+      "expected_sha256": "2676666c0d44892309b02a5c2bb483ef7e7e213dee21950d06206aa4ff5ff14a",
+      "actual_sha256": "2676666c0d44892309b02a5c2bb483ef7e7e213dee21950d06206aa4ff5ff14a",
+      "digest_verified": true,
+      "access": "controlled student",
+      "use": "Formal task orientation only",
+      "republished": false
+    },
+    {
+      "id": "RTO-SP2",
+      "filename": "RTO_2026-2027_Busi_BSB30120_Student Package_Task 2.docx",
+      "expected_sha256": "465a73f55661553d2c93cec553d26c99dadc06f1d7588d2f22de64e7e1abd145",
+      "actual_sha256": "465a73f55661553d2c93cec553d26c99dadc06f1d7588d2f22de64e7e1abd145",
+      "digest_verified": true,
+      "access": "controlled student",
+      "use": "Formal task orientation only",
+      "republished": false
+    },
+    {
+      "id": "RTO-SP3",
+      "filename": "RTO_2026-2027_Busi_BSB30120_Student Package_Task 3.docx",
+      "expected_sha256": "105d32b08b94229fa72e79fff5bcf39bd29bc2afbdf03738f74b916f41f81980",
+      "actual_sha256": "105d32b08b94229fa72e79fff5bcf39bd29bc2afbdf03738f74b916f41f81980",
+      "digest_verified": true,
+      "access": "controlled student",
+      "use": "Formal task orientation only",
+      "republished": false
+    },
+    {
+      "id": "RTO-SP4",
+      "filename": "RTO_2026-2027_Busi_BSB30120_Student Package_Task 4.docx",
+      "expected_sha256": "b4eddd005c623d2f1a9803f116406bf70833ef2460cc4029d48699d382e5b9c7",
+      "actual_sha256": "b4eddd005c623d2f1a9803f116406bf70833ef2460cc4029d48699d382e5b9c7",
+      "digest_verified": true,
+      "access": "controlled student",
+      "use": "Formal task orientation only",
+      "republished": false
+    },
+    {
+      "id": "RTO-TP1",
+      "filename": "RTO_2026-2026_Busi_BSB30120_Teaching Program_Task 1.docx",
+      "expected_sha256": "ccc39bb37307dacbccb4e81243429eb0fb01c0848e93565bcc6132f168b50a37",
+      "actual_sha256": "ccc39bb37307dacbccb4e81243429eb0fb01c0848e93565bcc6132f168b50a37",
+      "digest_verified": true,
+      "access": "staff",
+      "use": "Delivery and learning domains",
+      "republished": false
+    },
+    {
+      "id": "RTO-TP2",
+      "filename": "RTO_2026-2026_Busi_BSB30120_Teaching Program_Task 2.docx",
+      "expected_sha256": "80ffd8f12a4bcbc8280dfe6e67b6fd9b3af4139f20183b67902882eab03e0b27",
+      "actual_sha256": "80ffd8f12a4bcbc8280dfe6e67b6fd9b3af4139f20183b67902882eab03e0b27",
+      "digest_verified": true,
+      "access": "staff",
+      "use": "Delivery domains; copied overview excluded",
+      "republished": false
+    },
+    {
+      "id": "RTO-TP3",
+      "filename": "RTO_2026-2026_Busi_BSB30120_Teaching Program_Task 3.docx",
+      "expected_sha256": "a2597dee23fa16ad73bdde2cc21ed8196126ec977cd905f09120ae72c8ad27a5",
+      "actual_sha256": "a2597dee23fa16ad73bdde2cc21ed8196126ec977cd905f09120ae72c8ad27a5",
+      "digest_verified": true,
+      "access": "staff",
+      "use": "Delivery domains; copied overview excluded",
+      "republished": false
+    },
+    {
+      "id": "RTO-TP4",
+      "filename": "RTO_2026-2026_Busi_BSB30120_Teaching Program_Task 4.docx",
+      "expected_sha256": "f468592dbbf688607869a43d9352efaa5cc252d629d58a166f7b2dec2393d9d9",
+      "actual_sha256": "f468592dbbf688607869a43d9352efaa5cc252d629d58a166f7b2dec2393d9d9",
+      "digest_verified": true,
+      "access": "staff",
+      "use": "Delivery and learning domains",
+      "republished": false
+    },
+    {
+      "id": "RTO-TP5",
+      "filename": "RTO_2026-2026_Busi_BSB30120_Teaching Program_Task 5.docx",
+      "expected_sha256": "2744ba8f33540b4bc7775c856a27692fdfdc619d8b9f493292a298d76dcb84c2",
+      "actual_sha256": "2744ba8f33540b4bc7775c856a27692fdfdc619d8b9f493292a298d76dcb84c2",
+      "digest_verified": true,
+      "access": "staff",
+      "use": "Delivery domains; student package absent",
+      "republished": false
+    },
+    {
+      "id": "RTO-TP6",
+      "filename": "RTO_2026-2026_Busi_BSB30120_Teaching Program_Task 6.docx",
+      "expected_sha256": "65e8821d0faf3d97132c0b3c604675b04a1b0a58bfb19e6653666a068f37e712",
+      "actual_sha256": "65e8821d0faf3d97132c0b3c604675b04a1b0a58bfb19e6653666a068f37e712",
+      "digest_verified": true,
+      "access": "staff",
+      "use": "Delivery domains; student package absent",
+      "republished": false
+    },
+    {
+      "id": "RTO-TP7",
+      "filename": "RTO_2026-2026_Busi_BSB30120_Teaching Program_Task 7.docx",
+      "expected_sha256": "5e2f5cdfd258c1077c8cb09f791001942634fa3e6535ca076d45c9eeb740b50e",
+      "actual_sha256": "5e2f5cdfd258c1077c8cb09f791001942634fa3e6535ca076d45c9eeb740b50e",
+      "digest_verified": true,
+      "access": "staff",
+      "use": "Delivery domains; old-template defects recorded",
+      "republished": false
+    },
+    {
+      "id": "RTO-DESC",
+      "filename": "RTO_2026_Busi_BSB30120_Course Descriptor_240Hr.docx",
+      "expected_sha256": "e71dfa4386ad78b0ee6a4c5aaf41bc502bc7f96635af11317a3ca07afa6c2d47",
+      "actual_sha256": "e71dfa4386ad78b0ee6a4c5aaf41bc502bc7f96635af11317a3ca07afa6c2d47",
+      "digest_verified": true,
+      "access": "controlled orientation",
+      "use": "Course-orientation facts; local placeholders excluded",
+      "republished": false
+    }
+  ],
+  "school_sources": [
+    {
+      "id": "DRIVE-SCOPE",
+      "filename": "BSV26-27_Scope & Sequence.pdf",
+      "expected_sha256": "e4c67af1bf33dfff32459950295121e79e5e1e15bef132c73cc96de3b0e053f6",
+      "actual_sha256": "e4c67af1bf33dfff32459950295121e79e5e1e15bef132c73cc96de3b0e053f6",
+      "digest_verified": true,
+      "access": "staff planning",
+      "url": "https://drive.google.com/file/d/1nuRjefMoN6QFnkDwcVmCfSZbyi5_uQJF/view?usp=classroom_web&authuser=1",
+      "republished": false
+    },
+    {
+      "id": "DRIVE-UNITS",
+      "filename": "BSV26-27_Units of competency.pdf",
+      "expected_sha256": "ecc6c992d6a83308577f823d01adedb18e4e79cf9b5744edd4b612376e85a4c9",
+      "actual_sha256": "ecc6c992d6a83308577f823d01adedb18e4e79cf9b5744edd4b612376e85a4c9",
+      "digest_verified": true,
+      "access": "staff planning",
+      "url": "https://drive.google.com/file/d/1M0rpBDrg2hOjod55wHHB5E1g8YM9dzn3/view?usp=classroom_web&authuser=1",
+      "republished": false
+    },
+    {
+      "id": "DRIVE-PROGRAM",
+      "filename": "Business Services_Programming Overview_2026.docx",
+      "expected_sha256": "26affd4126c840a473a9d71079f3454bb9fb9ce5c1cd949acb294a167a89a881",
+      "actual_sha256": "26affd4126c840a473a9d71079f3454bb9fb9ce5c1cd949acb294a167a89a881",
+      "digest_verified": true,
+      "access": "staff delivery record",
+      "url": "https://docs.google.com/document/d/1mtUsaOjoUZXWefFEyxfOXsZGHiXTAzWUq9jr2Yp2MGY/edit?usp=classroom_web&authuser=1",
+      "republished": false
+    }
+  ],
+  "controlled_destinations": [
+    {
+      "id": "CLASSROOM-11BSV",
+      "title": "11BSV 2026 VET Business Services - Mrs Murray",
+      "access": "controlled class",
+      "url": "https://classroom.google.com/u/1/w/ODM4Mzk4ODg2NTU0/t/all",
+      "inspected": "2026-08-24"
+    },
+    {
+      "id": "DRIVE-CLASS-ROOT",
+      "title": "Business Services class Drive",
+      "access": "controlled class",
+      "url": "https://drive.google.com/drive/folders/11RdYf3FK919WWN4EJEi8kQ8Y4mkdUWQ-RiKZUbgfru2P87LNT1bJbBbYqxZa3siwUdZc1FzO?authuser=1",
+      "inspected": "2026-08-24"
+    },
+    {
+      "id": "RTO-LIBRARY",
+      "title": "NSW Department of Education VET Training Assets",
+      "access": "controlled RTO",
+      "url": "https://apps.powerapps.com/play/e/default-05a0e69a-418a-47c1-9c25-9387261bf991/a/5a20f480-9b58-422b-b013-303698367f68?tenantId=05a0e69a-418a-47c1-9c25-9387261bf991",
+      "inspected": "2026-08-24"
+    },
+    {
+      "id": "DRIVE-AS",
+      "title": "Assessment Schedule",
+      "access": "controlled class",
+      "url": "https://drive.google.com/file/d/1v8nUvow2ScScfSV8rl6kEyXNxoIVbKHR/view?usp=classroom_web&authuser=1",
+      "inspected": "2026-08-24"
+    }
+  ],
+  "known_source_defects": [
+    "Assessment Schedule raw layer contains copied Hospitality Operations text and blank timing fields.",
+    "Teaching Programs 2 and 3 contain copied software/data overviews under unrelated units.",
+    "Teaching Program filenames say 2026-2026 while internal delivery year is 2026/27.",
+    "Task 7 teaching program retains a 2024 template and incorrect core/elective wording.",
+    "Programming Overview contains apparent date typographical errors: 17/2/25 and 27/3/326.",
+    "TAS packaging states 13 units while the local HSC plan lists 14 units.",
+    "Current Student Packages for Tasks 5-7 were absent from the inspected 2026 library selection."
+  ],
+  "task_map": [
+    {
+      "id": 1,
+      "title": "Let’s get tech savvy",
+      "planned_hours": 25,
+      "units": [
+        {
+          "code": "BSBTEC201",
+          "title": "Use business software applications"
+        },
+        {
+          "code": "BSBTEC202",
+          "title": "Use digital technologies to communicate in a work environment"
+        }
+      ],
+      "assessment_state": "Current controlled student package located",
+      "task_route": "task.html?id=1",
+      "activity_route": "activities.html#task-1",
+      "modules": [
+        {
+          "id": 1,
+          "title": "Purpose, audience and software choice",
+          "purpose": "Make a defensible software choice before beginning work.",
+          "success_criteria": [
+            "Identify the task purpose, audience, required format and presentation standard.",
+            "Compare available applications by function rather than habit.",
+            "Clarify an unclear requirement with the right person before producing work."
+          ],
+          "lesson_route": "lesson.html?task=1&module=1",
+          "photo": "assets/images/t1-purpose-software.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        },
+        {
+          "id": 2,
+          "title": "Ergonomic and safe technology use",
+          "purpose": "Set up and use a workstation in a way that supports safe, sustained work.",
+          "success_criteria": [
+            "Recognise features of a neutral working posture.",
+            "Adjust furniture, equipment and lighting to the individual and task.",
+            "Use breaks, task variation and reporting when discomfort or a fault appears."
+          ],
+          "lesson_route": "lesson.html?task=1&module=2",
+          "photo": "assets/images/t1-ergonomic-workstation.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        },
+        {
+          "id": 3,
+          "title": "Accurate data and file control",
+          "purpose": "Enter, check, format, name and store information so another worker can recover the right version.",
+          "success_criteria": [
+            "Use a deliberate check against the source and task requirement.",
+            "Apply consistent file names and folder locations.",
+            "Separate working drafts from an approved final output."
+          ],
+          "lesson_route": "lesson.html?task=1&module=3",
+          "photo": "assets/images/t1-data-file-control.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        },
+        {
+          "id": 4,
+          "title": "Digital workplace communication",
+          "purpose": "Choose a suitable digital channel and send a clear, secure, professional message.",
+          "success_criteria": [
+            "Match communication method to purpose, audience and urgency.",
+            "Structure a message so the required action is easy to find.",
+            "Apply privacy, security and suspicious-message checks before acting."
+          ],
+          "lesson_route": "lesson.html?task=1&module=4",
+          "photo": "assets/images/t1-digital-communication.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Organising business safely",
+      "planned_hours": 40,
+      "units": [
+        {
+          "code": "BSBWHS311",
+          "title": "Assist with maintaining workplace safety"
+        },
+        {
+          "code": "BSBINS302",
+          "title": "Organise workplace information"
+        }
+      ],
+      "assessment_state": "Current controlled student package located",
+      "task_route": "task.html?id=2",
+      "activity_route": "activities.html#task-2",
+      "modules": [
+        {
+          "id": 1,
+          "title": "WHS roles and consultation",
+          "purpose": "Recognise WHS responsibilities and contribute useful information through the organisation’s consultation process.",
+          "success_criteria": [
+            "Distinguish a worker’s actions from a supervisor’s or organisation’s responsibilities.",
+            "Explain why consultation should occur before and during workplace change.",
+            "Record and follow up a safety concern through the approved process."
+          ],
+          "lesson_route": "lesson.html?task=2&module=1",
+          "photo": "assets/images/t2-whs-consultation.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        },
+        {
+          "id": 2,
+          "title": "Hazards, risks and controls",
+          "purpose": "Describe a hazard and risk clearly, then prefer stronger controls where reasonably practicable.",
+          "success_criteria": [
+            "Separate the hazard from the possible harm and exposure.",
+            "Compare control options using the hierarchy of control.",
+            "Recognise that local risk processes and authorised decisions still apply."
+          ],
+          "lesson_route": "lesson.html?task=2&module=2",
+          "photo": "assets/images/t2-hazards-risks-controls.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        },
+        {
+          "id": 3,
+          "title": "Incidents, emergencies and records",
+          "purpose": "Respond within role, follow the current local emergency process and create accurate records for review.",
+          "success_criteria": [
+            "Prioritise immediate safety and authorised directions during an emergency.",
+            "Distinguish an incident, injury, hazard and emergency record.",
+            "Use factual observations to support review and improvement."
+          ],
+          "lesson_route": "lesson.html?task=2&module=3",
+          "photo": "assets/images/t2-incidents-emergencies.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        },
+        {
+          "id": 4,
+          "title": "Secure workplace information",
+          "purpose": "Collect, organise, distribute, store and improve information within current workplace rules.",
+          "success_criteria": [
+            "Check the relevance, reliability and currency of information.",
+            "Apply access, privacy, security and storage requirements.",
+            "Seek feedback and improve an information process without changing authority."
+          ],
+          "lesson_route": "lesson.html?task=2&module=4",
+          "photo": "assets/images/t2-secure-information.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Working in industry",
+      "planned_hours": 40,
+      "units": [
+        {
+          "code": "BSBXCM301",
+          "title": "Engage in workplace communication"
+        },
+        {
+          "code": "BSBOPS201",
+          "title": "Work effectively in business environments"
+        }
+      ],
+      "assessment_state": "Current controlled student package located",
+      "task_route": "task.html?id=3",
+      "activity_route": "activities.html#task-3",
+      "modules": [
+        {
+          "id": 1,
+          "title": "Business context, roles and responsibilities",
+          "purpose": "Use organisational information to understand your role, responsibilities, standards and support pathways.",
+          "success_criteria": [
+            "Locate the organisational documents relevant to a work task.",
+            "Distinguish your role from another worker’s or supervisor’s authority.",
+            "Escalate an issue to an appropriate person with useful information."
+          ],
+          "lesson_route": "lesson.html?task=3&module=1",
+          "photo": "assets/images/t3-business-context.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        },
+        {
+          "id": 2,
+          "title": "Plan workplace communication",
+          "purpose": "Plan and deliver a workplace message that is clear, respectful and suited to the audience.",
+          "success_criteria": [
+            "State the purpose and desired response before choosing the channel.",
+            "Organise essential information in a logical order.",
+            "Use questions and confirmation to check shared understanding."
+          ],
+          "lesson_route": "lesson.html?task=3&module=2",
+          "photo": "assets/images/t3-plan-communication.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        },
+        {
+          "id": 3,
+          "title": "Inclusive communication and barriers",
+          "purpose": "Recognise communication barriers and make respectful adjustments within the organisation’s process.",
+          "success_criteria": [
+            "Identify environmental, language, cultural, access and assumption-based barriers.",
+            "Adjust language, method, pace or format without patronising the receiver.",
+            "Seek feedback and support when a barrier remains."
+          ],
+          "lesson_route": "lesson.html?task=3&module=3",
+          "photo": "assets/images/t3-inclusive-communication.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        },
+        {
+          "id": 4,
+          "title": "Teamwork, workload and routine problems",
+          "purpose": "Coordinate work, manage a realistic workload and seek help when a routine problem exceeds your role.",
+          "success_criteria": [
+            "Use objectives, deadlines, dependencies and impact to set priorities.",
+            "Communicate progress and constraints before a deadline fails.",
+            "Contribute to a routine solution and escalate when needed."
+          ],
+          "lesson_route": "lesson.html?task=3&module=4",
+          "photo": "assets/images/t3-teamwork-workload.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Wellbeing",
+      "planned_hours": 10,
+      "units": [
+        {
+          "code": "BSBPEF201",
+          "title": "Support personal wellbeing in the workplace"
+        }
+      ],
+      "assessment_state": "Current controlled student package located",
+      "task_route": "task.html?id=4",
+      "activity_route": "activities.html#task-4",
+      "modules": [
+        {
+          "id": 1,
+          "title": "Wellbeing factors and early signs",
+          "purpose": "Identify factors that can support or reduce wellbeing and respond early within your role.",
+          "success_criteria": [
+            "Describe personal and workplace factors without diagnosing a person.",
+            "Recognise changes that may signal support or workload review is needed.",
+            "Choose a proportionate self-management, communication or support action."
+          ],
+          "lesson_route": "lesson.html?task=4&module=1",
+          "photo": "assets/images/t4-wellbeing-factors.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        },
+        {
+          "id": 2,
+          "title": "Communication styles and methods",
+          "purpose": "Compare passive, aggressive and assertive communication and choose a suitable method for a wellbeing concern.",
+          "success_criteria": [
+            "Recognise the likely effect of passive, aggressive and assertive styles.",
+            "Choose between direct, indirect, formal and informal methods for a purpose.",
+            "Frame a clear observation, impact and reasonable request."
+          ],
+          "lesson_route": "lesson.html?task=4&module=2",
+          "photo": "assets/images/t4-communication-styles.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        },
+        {
+          "id": 3,
+          "title": "Workplace wellbeing resources",
+          "purpose": "Compare workplace wellbeing resources and use the current authorised access pathway.",
+          "success_criteria": [
+            "Distinguish formal resources from informal support.",
+            "Compare confidentiality, expertise, availability and referral needs.",
+            "Locate the organisation’s current EAP or support information without inventing access details."
+          ],
+          "lesson_route": "lesson.html?task=4&module=3",
+          "photo": "assets/images/t4-wellbeing-resources.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        },
+        {
+          "id": 4,
+          "title": "Plan and review a supervisor conversation",
+          "purpose": "Prepare, conduct and review a respectful conversation about a workplace wellbeing factor.",
+          "success_criteria": [
+            "Set a clear purpose and reasonable desired outcome.",
+            "Prepare an assertive message and a strategy for a negative response.",
+            "Review what was agreed and identify an appropriate next step."
+          ],
+          "lesson_route": "lesson.html?task=4&module=4",
+          "photo": "assets/images/t4-supervisor-conversation.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Mastering document design",
+      "planned_hours": 45,
+      "units": [
+        {
+          "code": "BSBPEF301",
+          "title": "Organise personal work priorities"
+        },
+        {
+          "code": "BSBTEC301",
+          "title": "Design and produce business documents"
+        }
+      ],
+      "assessment_state": "Teaching program located; current student package not present — Teacher/RTO to confirm",
+      "task_route": "task.html?id=5",
+      "activity_route": "activities.html#task-5",
+      "modules": [
+        {
+          "id": 1,
+          "title": "Goals, KPIs and priorities",
+          "purpose": "Translate goals and performance expectations into a defensible order of work.",
+          "success_criteria": [
+            "Connect a work task to an objective or expected result.",
+            "Use deadline, impact, dependency, risk and effort to set priority.",
+            "Clarify competing expectations before committing to an unrealistic plan."
+          ],
+          "lesson_route": "lesson.html?task=5&module=1",
+          "photo": "assets/images/t5-goals-priorities.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        },
+        {
+          "id": 2,
+          "title": "Digital work plans and contingencies",
+          "purpose": "Build and maintain a realistic digital work plan that can respond to change.",
+          "success_criteria": [
+            "Break a result into sequenced actions and milestones.",
+            "Identify resources, dependencies, risks and a proportionate contingency.",
+            "Update progress and communicate a change before it causes wider delay."
+          ],
+          "lesson_route": "lesson.html?task=5&module=2",
+          "photo": "assets/images/t5-work-plans.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        },
+        {
+          "id": 3,
+          "title": "Performance, feedback and development",
+          "purpose": "Monitor expected and actual performance, seek feedback and turn it into a development action.",
+          "success_criteria": [
+            "Compare progress or quality with an agreed objective and standard.",
+            "Ask for specific, usable feedback and clarify its meaning.",
+            "Identify, complete and record an appropriate development action."
+          ],
+          "lesson_route": "lesson.html?task=5&module=3",
+          "photo": "assets/images/t5-performance-feedback.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        },
+        {
+          "id": 4,
+          "title": "Document purpose, layout and style",
+          "purpose": "Plan a business document’s structure and visual hierarchy before producing it.",
+          "success_criteria": [
+            "Match document type and content to purpose and audience.",
+            "Use hierarchy, alignment, spacing and consistency to aid reading.",
+            "Apply the current organisational style guide and clarify conflicts."
+          ],
+          "lesson_route": "lesson.html?task=5&module=4",
+          "photo": "assets/images/t5-document-design.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        },
+        {
+          "id": 5,
+          "title": "Produce, proofread, store and present",
+          "purpose": "Produce and finalise a business document through a controlled quality-check and storage process.",
+          "success_criteria": [
+            "Use software functions efficiently while maintaining consistent design.",
+            "Proofread content, language, data, layout and task requirements in separate passes.",
+            "Name, store and present the final output through the approved method."
+          ],
+          "lesson_route": "lesson.html?task=5&module=5",
+          "photo": "assets/images/t5-proofread-store-present.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Sharing is caring",
+      "planned_hours": 45,
+      "units": [
+        {
+          "code": "BSBSUS211",
+          "title": "Participate in sustainable work practices"
+        },
+        {
+          "code": "BSBTWK301",
+          "title": "Use inclusive work practices"
+        },
+        {
+          "code": "BSBTEC303",
+          "title": "Create electronic presentations"
+        }
+      ],
+      "assessment_state": "Teaching program located; current student package not present — Teacher/RTO to confirm",
+      "task_route": "task.html?id=6",
+      "activity_route": "activities.html#task-6",
+      "modules": [
+        {
+          "id": 1,
+          "title": "Sustainability foundations",
+          "purpose": "Recognise environmental, economic and social sustainability in ordinary business work.",
+          "success_criteria": [
+            "Give workplace examples of environmental, economic and social considerations.",
+            "Connect everyday actions to resource use, waste, cost and people.",
+            "Work within organisational requirements and your own authority."
+          ],
+          "lesson_route": "lesson.html?task=6&module=1",
+          "photo": "assets/images/t6-sustainability-foundations.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        },
+        {
+          "id": 2,
+          "title": "Measure resource use and inefficiency",
+          "purpose": "Collect and organise resource-use information to identify patterns and possible inefficiency.",
+          "success_criteria": [
+            "Define a consistent measure, unit and time period.",
+            "Check data quality before comparing results.",
+            "Describe a pattern without overstating cause."
+          ],
+          "lesson_route": "lesson.html?task=6&module=2",
+          "photo": "assets/images/t6-resource-measurement.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        },
+        {
+          "id": 3,
+          "title": "Improvement proposals and reporting",
+          "purpose": "Prepare a bounded sustainability improvement proposal and report it through the approved process.",
+          "success_criteria": [
+            "State the problem using evidence and an appropriately cautious claim.",
+            "Propose an action within scope, with responsibility and resources.",
+            "Define a review measure, time point and reporting route."
+          ],
+          "lesson_route": "lesson.html?task=6&module=3",
+          "photo": "assets/images/t6-improvement-proposal.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        },
+        {
+          "id": 4,
+          "title": "Inclusive work practices",
+          "purpose": "Contribute to inclusive work and respectful reasonable adjustments within current organisational and legal requirements.",
+          "success_criteria": [
+            "Recognise barriers created by process, environment, language or assumptions.",
+            "Adjust routine communication and work practices respectfully.",
+            "Use the approved process for reasonable adjustments or unresolved concerns."
+          ],
+          "lesson_route": "lesson.html?task=6&module=4",
+          "photo": "assets/images/t6-inclusive-practice.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        },
+        {
+          "id": 5,
+          "title": "Accessible electronic presentations",
+          "purpose": "Plan, create, check and finalise an electronic presentation that supports the audience and task.",
+          "success_criteria": [
+            "Set purpose, audience, message and sequence before choosing a slide design.",
+            "Use readable hierarchy, contrast, meaningful visuals and accessible media.",
+            "Test the delivered file, links, notes and alternative format."
+          ],
+          "lesson_route": "lesson.html?task=6&module=5",
+          "photo": "assets/images/t6-accessible-presentations.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Thinking critically",
+      "planned_hours": 35,
+      "units": [
+        {
+          "code": "BSBCRT311",
+          "title": "Apply critical thinking skills in a team environment"
+        },
+        {
+          "code": "BSBOPS301",
+          "title": "Maintain business resources"
+        }
+      ],
+      "assessment_state": "Teaching program located; current student package not present — Teacher/RTO to confirm",
+      "task_route": "task.html?id=7",
+      "activity_route": "activities.html#task-7",
+      "modules": [
+        {
+          "id": 1,
+          "title": "Define the problem and consult stakeholders",
+          "purpose": "Frame a workplace problem within team roles and gather relevant stakeholder perspectives.",
+          "success_criteria": [
+            "Write a neutral problem statement with scope and impact.",
+            "Develop open, clarifying and evidence-seeking questions.",
+            "Consult relevant stakeholders without promising an outcome outside authority."
+          ],
+          "lesson_route": "lesson.html?task=7&module=1",
+          "photo": "assets/images/t7-define-problem.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        },
+        {
+          "id": 2,
+          "title": "Generate and evaluate solutions",
+          "purpose": "Generate more than one solution and compare options against agreed evidence-based criteria.",
+          "success_criteria": [
+            "Use team knowledge and a deliberate creative-thinking method to produce options.",
+            "Define criteria and weights that reflect the problem and constraints.",
+            "Test assumptions, trade-offs and risks before recommending an option."
+          ],
+          "lesson_route": "lesson.html?task=7&module=2",
+          "photo": "assets/images/t7-evaluate-solutions.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        },
+        {
+          "id": 3,
+          "title": "Present, challenge and review a solution",
+          "purpose": "Present a reasoned recommendation, respond to challenge and improve the team’s thinking process.",
+          "success_criteria": [
+            "Explain how evidence and criteria led to the recommendation.",
+            "Respond to questions honestly, including uncertainty and boundaries.",
+            "Use feedback to improve the solution and the team’s future process."
+          ],
+          "lesson_route": "lesson.html?task=7&module=3",
+          "photo": "assets/images/t7-present-review.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        },
+        {
+          "id": 4,
+          "title": "Forecast and monitor business resources",
+          "purpose": "Forecast, acquire, store, allocate and monitor resources through current organisational requirements.",
+          "success_criteria": [
+            "Estimate resource need from planned activity, existing stock and lead time.",
+            "Compare supplier or acquisition options against approved criteria.",
+            "Maintain accurate storage, allocation and usage records and investigate variance."
+          ],
+          "lesson_route": "lesson.html?task=7&module=4",
+          "photo": "assets/images/t7-business-resources.png",
+          "check_count": 2,
+          "has_capstone_prompt": true
+        }
+      ]
+    }
+  ],
+  "assessment_boundary": {
+    "student_packages_located": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "student_packages_missing": [
+      5,
+      6,
+      7
+    ],
+    "assessor_packages_copied": false,
+    "controlled_assessment_files_republished": false,
+    "permitted_site_use": "Broad orientation, supplementary explanation, fresh practice and controlled links only",
+    "prohibited_site_use": "Task questions, evidence quantities, conditions, assessor content, model responses, submission or competency decisions"
+  },
+  "privacy_boundary": "No learner data, names, USIs, grades, student work, assessment files, identifiable workplace records or private health details are packaged.",
+  "visual_contract": {
+    "target": 30,
+    "deployed": 30,
+    "one_per_module": true,
+    "generated_privacy_safe_scenes": true,
+    "teacher_sign_off_required": true
+  },
+  "confirmations": [
+    "Confirm the approved Evidence Central or RTO destination for each formal task.",
+    "Obtain current Student Packages and exact formal assessment structure for Tasks 5–7.",
+    "Replace or correct the assessment schedule containing copied Hospitality Operations text and blank timing fields.",
+    "Correct the copied software/data overviews in Teaching Programs 2 and 3.",
+    "Confirm local dates, weeks, Task 4 sequence and assessment readiness arrangements.",
+    "Confirm why the local plan lists 14 units while BSB30120 packaging requires 13.",
+    "Confirm the current PPG policy manual, EAP route, style guide, job descriptions, templates and WHS forms.",
+    "Confirm fees, equipment, software, supervision, adjustments, work placement and assessor arrangements.",
+    "Correct Task 7’s old template/version and core/elective wording.",
+    "Correct typographical dates in the local Programming Overview and decide whether it extends beyond Task 1.",
+    "Confirm publication rights for each controlled RTO and school file; the candidate links rather than republishes by default.",
+    "Record teacher sign-off for all generated visuals, fictional scenarios, controlled links and Task 5–7 learning routes."
+  ],
+  "release_state": {
+    "local_preparation": "complete",
+    "repository": "stevencowell/BSB30120-Business-Services",
+    "branch": "main",
+    "pages_source": "main:/",
+    "live_url": "https://stevencowell.github.io/BSB30120-Business-Services/",
+    "committed": false,
+    "pushed": false,
+    "deployed": false,
+    "classroom_posted": false,
+    "live_verified": false,
+    "public_release_authority": true,
+    "public_release_authority_date": "2026-08-25",
+    "authority_source": "Steve's explicit instruction in this task",
+    "state": "NETWORK_ALIGNED_ACCEPTANCE_CANDIDATE"
+  },
+  "network_alignment_contract": {
+    "benchmark_sites": [
+      "https://stevencowell.github.io/SIT20322-Hospitality/",
+      "https://stevencowell.github.io/CPC20220-Construction-Pathways/",
+      "https://stevencowell.github.io/MEM10119-Engineering/"
+    ],
+    "per_module_package": {
+      "eight_slide_web_deck": true,
+      "editable_powerpoint": true,
+      "realistic_workplace_visual": true,
+      "matched_video_or_honest_equivalent": true,
+      "four_part_formative_evidence": [
+        "Context",
+        "Decision",
+        "Reasoning",
+        "Result and next step"
+      ]
+    },
+    "preserved_assessment_boundary": "Supplementary learning only; current RTO task, assessor directions and authorised systems control formal evidence and competency decisions."
+  }
+}

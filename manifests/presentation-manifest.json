@@ -1,0 +1,803 @@
+{
+  "schema_version": "2.0",
+  "build_id": "bsb30120-supplementary-2026-08-25-v2",
+  "generated_at": "2026-08-24T19:43:58.858Z",
+  "state": "30_COMPLETE_MODULE_DECKS",
+  "library_route": "presentations.html",
+  "module_decks": 30,
+  "slides_per_deck": 8,
+  "total_slides": 240,
+  "web_decks": 30,
+  "editable_powerpoints": 30,
+  "qa": {
+    "artifact_tool_renders_inspected": "240_OF_240",
+    "pptx_opened_in_microsoft_powerpoint": "30_OF_30",
+    "slide_count": "30_OF_30_HAVE_8",
+    "source_notes": "240_OF_240",
+    "realistic_title_images": "30_OF_30",
+    "web_slide_overflow": "0_OF_480_DESKTOP_AND_390PX_MEASUREMENTS",
+    "print_save_pdf": "8_OF_8_PAGES_RENDERED_AND_VISUALLY_INSPECTED"
+  },
+  "presentations": [
+    {
+      "task_id": 1,
+      "module_id": 1,
+      "title": "Purpose, audience and software choice",
+      "web_route": "presentation.html?task=1&module=1",
+      "lesson_route": "lesson.html?task=1&module=1",
+      "image": "assets/images/t1-purpose-software.png",
+      "pptx": {
+        "path": "downloads/presentations/T01-M01-Purpose-audience-and-software-choice.pptx",
+        "bytes": 1798265,
+        "sha256": "341c4330f655952c24496321a01057063ff09e058f68865980b1c4385e8ef983"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 1,
+      "module_id": 2,
+      "title": "Ergonomic and safe technology use",
+      "web_route": "presentation.html?task=1&module=2",
+      "lesson_route": "lesson.html?task=1&module=2",
+      "image": "assets/images/t1-ergonomic-workstation.png",
+      "pptx": {
+        "path": "downloads/presentations/T01-M02-Ergonomic-and-safe-technology-use.pptx",
+        "bytes": 2045389,
+        "sha256": "f9b309ceff6dfd52b093119f151de45372a0f738924b2675ac4f6efaaf25d7c2"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 1,
+      "module_id": 3,
+      "title": "Accurate data and file control",
+      "web_route": "presentation.html?task=1&module=3",
+      "lesson_route": "lesson.html?task=1&module=3",
+      "image": "assets/images/t1-data-file-control.png",
+      "pptx": {
+        "path": "downloads/presentations/T01-M03-Accurate-data-and-file-control.pptx",
+        "bytes": 1950230,
+        "sha256": "1c6259f87fbb0875cae02e7e5538c9d3bc39f16211aad10eb645ad39c5adddfe"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 1,
+      "module_id": 4,
+      "title": "Digital workplace communication",
+      "web_route": "presentation.html?task=1&module=4",
+      "lesson_route": "lesson.html?task=1&module=4",
+      "image": "assets/images/t1-digital-communication.png",
+      "pptx": {
+        "path": "downloads/presentations/T01-M04-Digital-workplace-communication.pptx",
+        "bytes": 2093889,
+        "sha256": "32847dc4ef362062b615913efdbf76d6934f6782d1e9cc272fdf20ec8171289a"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 2,
+      "module_id": 1,
+      "title": "WHS roles and consultation",
+      "web_route": "presentation.html?task=2&module=1",
+      "lesson_route": "lesson.html?task=2&module=1",
+      "image": "assets/images/t2-whs-consultation.png",
+      "pptx": {
+        "path": "downloads/presentations/T02-M01-WHS-roles-and-consultation.pptx",
+        "bytes": 2012733,
+        "sha256": "55be58b8b4f000493cc29e70c1403b563a4d2a9fd5cf3260314a4fc72ed7d111"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 2,
+      "module_id": 2,
+      "title": "Hazards, risks and controls",
+      "web_route": "presentation.html?task=2&module=2",
+      "lesson_route": "lesson.html?task=2&module=2",
+      "image": "assets/images/t2-hazards-risks-controls.png",
+      "pptx": {
+        "path": "downloads/presentations/T02-M02-Hazards-risks-and-controls.pptx",
+        "bytes": 2259636,
+        "sha256": "889dfe768e057963b43c8fb017f2ba007a5a30c2e6b61f505944dab9d30c8d64"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 2,
+      "module_id": 3,
+      "title": "Incidents, emergencies and records",
+      "web_route": "presentation.html?task=2&module=3",
+      "lesson_route": "lesson.html?task=2&module=3",
+      "image": "assets/images/t2-incidents-emergencies.png",
+      "pptx": {
+        "path": "downloads/presentations/T02-M03-Incidents-emergencies-and-records.pptx",
+        "bytes": 2009242,
+        "sha256": "98a366cdc799fabd65b9d022c7c2c6ddd2cdd5bc3384d1366d2c06908df1a816"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 2,
+      "module_id": 4,
+      "title": "Secure workplace information",
+      "web_route": "presentation.html?task=2&module=4",
+      "lesson_route": "lesson.html?task=2&module=4",
+      "image": "assets/images/t2-secure-information.png",
+      "pptx": {
+        "path": "downloads/presentations/T02-M04-Secure-workplace-information.pptx",
+        "bytes": 1955421,
+        "sha256": "ff563ef405b0e3c3787f35c13383f992a712a2083ead37189a08546ff6bd11ec"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 3,
+      "module_id": 1,
+      "title": "Business context, roles and responsibilities",
+      "web_route": "presentation.html?task=3&module=1",
+      "lesson_route": "lesson.html?task=3&module=1",
+      "image": "assets/images/t3-business-context.png",
+      "pptx": {
+        "path": "downloads/presentations/T03-M01-Business-context-roles-and-responsibilities.pptx",
+        "bytes": 2034284,
+        "sha256": "88773768e0a6ad8643e73aa834975e734ad1f85a93f023867261053b715e8437"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 3,
+      "module_id": 2,
+      "title": "Plan workplace communication",
+      "web_route": "presentation.html?task=3&module=2",
+      "lesson_route": "lesson.html?task=3&module=2",
+      "image": "assets/images/t3-plan-communication.png",
+      "pptx": {
+        "path": "downloads/presentations/T03-M02-Plan-workplace-communication.pptx",
+        "bytes": 1936930,
+        "sha256": "19d1339661c43359a090eb842b34a5a1fdc69d3f7ea71cce84eb6e6a628618bb"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 3,
+      "module_id": 3,
+      "title": "Inclusive communication and barriers",
+      "web_route": "presentation.html?task=3&module=3",
+      "lesson_route": "lesson.html?task=3&module=3",
+      "image": "assets/images/t3-inclusive-communication.png",
+      "pptx": {
+        "path": "downloads/presentations/T03-M03-Inclusive-communication-and-barriers.pptx",
+        "bytes": 2030628,
+        "sha256": "770bf653d0a18840bc23dc8a795a38b183e8f9051e9999256cc00c44ea7245dc"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 3,
+      "module_id": 4,
+      "title": "Teamwork, workload and routine problems",
+      "web_route": "presentation.html?task=3&module=4",
+      "lesson_route": "lesson.html?task=3&module=4",
+      "image": "assets/images/t3-teamwork-workload.png",
+      "pptx": {
+        "path": "downloads/presentations/T03-M04-Teamwork-workload-and-routine-problems.pptx",
+        "bytes": 2399539,
+        "sha256": "b96cd5b3867b03441c515841627e8a82f3988249875a74bcc7c21c2c1b84bfc2"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 4,
+      "module_id": 1,
+      "title": "Wellbeing factors and early signs",
+      "web_route": "presentation.html?task=4&module=1",
+      "lesson_route": "lesson.html?task=4&module=1",
+      "image": "assets/images/t4-wellbeing-factors.png",
+      "pptx": {
+        "path": "downloads/presentations/T04-M01-Wellbeing-factors-and-early-signs.pptx",
+        "bytes": 1832292,
+        "sha256": "b7c3cb3439bec68ca9423434d642a0bb227534058257969733ed39e3898be3aa"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 4,
+      "module_id": 2,
+      "title": "Communication styles and methods",
+      "web_route": "presentation.html?task=4&module=2",
+      "lesson_route": "lesson.html?task=4&module=2",
+      "image": "assets/images/t4-communication-styles.png",
+      "pptx": {
+        "path": "downloads/presentations/T04-M02-Communication-styles-and-methods.pptx",
+        "bytes": 2333790,
+        "sha256": "a9aa53c6fcbb36d854a308f558e623984cbf89e3bf6634419998c04675772b45"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 4,
+      "module_id": 3,
+      "title": "Workplace wellbeing resources",
+      "web_route": "presentation.html?task=4&module=3",
+      "lesson_route": "lesson.html?task=4&module=3",
+      "image": "assets/images/t4-wellbeing-resources.png",
+      "pptx": {
+        "path": "downloads/presentations/T04-M03-Workplace-wellbeing-resources.pptx",
+        "bytes": 2073034,
+        "sha256": "f43bc36bdf3dcfd6fee5a0c282afa714cce0c89cdd88c5920e97d8c5794569ec"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 4,
+      "module_id": 4,
+      "title": "Plan and review a supervisor conversation",
+      "web_route": "presentation.html?task=4&module=4",
+      "lesson_route": "lesson.html?task=4&module=4",
+      "image": "assets/images/t4-supervisor-conversation.png",
+      "pptx": {
+        "path": "downloads/presentations/T04-M04-Plan-and-review-a-supervisor-conversation.pptx",
+        "bytes": 1934228,
+        "sha256": "6499ffe30d213476415550c4109f1fe60b6d192aafa2d7d4e25664acad9b2421"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 5,
+      "module_id": 1,
+      "title": "Goals, KPIs and priorities",
+      "web_route": "presentation.html?task=5&module=1",
+      "lesson_route": "lesson.html?task=5&module=1",
+      "image": "assets/images/t5-goals-priorities.png",
+      "pptx": {
+        "path": "downloads/presentations/T05-M01-Goals-KPIs-and-priorities.pptx",
+        "bytes": 2646665,
+        "sha256": "a3971b4da8b5451ab8870fac13e3928bc4395057dcc9c2896b111039ac99e83e"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 5,
+      "module_id": 2,
+      "title": "Digital work plans and contingencies",
+      "web_route": "presentation.html?task=5&module=2",
+      "lesson_route": "lesson.html?task=5&module=2",
+      "image": "assets/images/t5-work-plans.png",
+      "pptx": {
+        "path": "downloads/presentations/T05-M02-Digital-work-plans-and-contingencies.pptx",
+        "bytes": 2314725,
+        "sha256": "b1e1fcf7f49342667b5e83ca074206005758eeb7319761381ccfd27a5d2b7309"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 5,
+      "module_id": 3,
+      "title": "Performance, feedback and development",
+      "web_route": "presentation.html?task=5&module=3",
+      "lesson_route": "lesson.html?task=5&module=3",
+      "image": "assets/images/t5-performance-feedback.png",
+      "pptx": {
+        "path": "downloads/presentations/T05-M03-Performance-feedback-and-development.pptx",
+        "bytes": 2372028,
+        "sha256": "273034a94d3230fb849a2c7708b1d66829459c271c14d0f6c020ddd1de477e6e"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 5,
+      "module_id": 4,
+      "title": "Document purpose, layout and style",
+      "web_route": "presentation.html?task=5&module=4",
+      "lesson_route": "lesson.html?task=5&module=4",
+      "image": "assets/images/t5-document-design.png",
+      "pptx": {
+        "path": "downloads/presentations/T05-M04-Document-purpose-layout-and-style.pptx",
+        "bytes": 2171294,
+        "sha256": "6d87c148fc06eea7f08ca4d25c1454704ea7fe36bc4f46ce849f992be922155e"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 5,
+      "module_id": 5,
+      "title": "Produce, proofread, store and present",
+      "web_route": "presentation.html?task=5&module=5",
+      "lesson_route": "lesson.html?task=5&module=5",
+      "image": "assets/images/t5-proofread-store-present.png",
+      "pptx": {
+        "path": "downloads/presentations/T05-M05-Produce-proofread-store-and-present.pptx",
+        "bytes": 2090467,
+        "sha256": "3e5eaee9c9e6d21828911f7189d5c095c79f4280ec43fa8e4b2dedb6d85f2f84"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 6,
+      "module_id": 1,
+      "title": "Sustainability foundations",
+      "web_route": "presentation.html?task=6&module=1",
+      "lesson_route": "lesson.html?task=6&module=1",
+      "image": "assets/images/t6-sustainability-foundations.png",
+      "pptx": {
+        "path": "downloads/presentations/T06-M01-Sustainability-foundations.pptx",
+        "bytes": 1871306,
+        "sha256": "27aeb9a5f24e69f655176f6304413db59ef0a63bdff5f9c050ad5aa08cade895"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 6,
+      "module_id": 2,
+      "title": "Measure resource use and inefficiency",
+      "web_route": "presentation.html?task=6&module=2",
+      "lesson_route": "lesson.html?task=6&module=2",
+      "image": "assets/images/t6-resource-measurement.png",
+      "pptx": {
+        "path": "downloads/presentations/T06-M02-Measure-resource-use-and-inefficiency.pptx",
+        "bytes": 1847035,
+        "sha256": "421919b42ed16b381390996b4fbf77339d6a47603416a4ab55255be4f16fe565"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 6,
+      "module_id": 3,
+      "title": "Improvement proposals and reporting",
+      "web_route": "presentation.html?task=6&module=3",
+      "lesson_route": "lesson.html?task=6&module=3",
+      "image": "assets/images/t6-improvement-proposal.png",
+      "pptx": {
+        "path": "downloads/presentations/T06-M03-Improvement-proposals-and-reporting.pptx",
+        "bytes": 2222007,
+        "sha256": "b9df5ce5399afdee2554281a8f61a3ecbf7a0b44a700b7d5658035d5dabd9578"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 6,
+      "module_id": 4,
+      "title": "Inclusive work practices",
+      "web_route": "presentation.html?task=6&module=4",
+      "lesson_route": "lesson.html?task=6&module=4",
+      "image": "assets/images/t6-inclusive-practice.png",
+      "pptx": {
+        "path": "downloads/presentations/T06-M04-Inclusive-work-practices.pptx",
+        "bytes": 2023913,
+        "sha256": "8d60c2015d6360231bbadba082d9d6804bae8d34999b4ddad305556e17b8701e"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 6,
+      "module_id": 5,
+      "title": "Accessible electronic presentations",
+      "web_route": "presentation.html?task=6&module=5",
+      "lesson_route": "lesson.html?task=6&module=5",
+      "image": "assets/images/t6-accessible-presentations.png",
+      "pptx": {
+        "path": "downloads/presentations/T06-M05-Accessible-electronic-presentations.pptx",
+        "bytes": 2334164,
+        "sha256": "7d0f0a0f893e096300e89de43b1d85900f730dd0fef962c90b00d447edde2066"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 7,
+      "module_id": 1,
+      "title": "Define the problem and consult stakeholders",
+      "web_route": "presentation.html?task=7&module=1",
+      "lesson_route": "lesson.html?task=7&module=1",
+      "image": "assets/images/t7-define-problem.png",
+      "pptx": {
+        "path": "downloads/presentations/T07-M01-Define-the-problem-and-consult-stakeholders.pptx",
+        "bytes": 2000856,
+        "sha256": "4c195a2a405981d40f154543b97a327fe3d47f2b4d5b6b95d748ff1df911e90c"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 7,
+      "module_id": 2,
+      "title": "Generate and evaluate solutions",
+      "web_route": "presentation.html?task=7&module=2",
+      "lesson_route": "lesson.html?task=7&module=2",
+      "image": "assets/images/t7-evaluate-solutions.png",
+      "pptx": {
+        "path": "downloads/presentations/T07-M02-Generate-and-evaluate-solutions.pptx",
+        "bytes": 2150199,
+        "sha256": "5fe054d1855fe6fcb6246db0b8833c6dfd437fcdfdfaf95dea77e8f19dac821e"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 7,
+      "module_id": 3,
+      "title": "Present, challenge and review a solution",
+      "web_route": "presentation.html?task=7&module=3",
+      "lesson_route": "lesson.html?task=7&module=3",
+      "image": "assets/images/t7-present-review.png",
+      "pptx": {
+        "path": "downloads/presentations/T07-M03-Present-challenge-and-review-a-solution.pptx",
+        "bytes": 1892828,
+        "sha256": "26c0313f0f52942e63cabf9e42d1fdff8240f5a3d16fc7008281fc87a48a2620"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    },
+    {
+      "task_id": 7,
+      "module_id": 4,
+      "title": "Forecast and monitor business resources",
+      "web_route": "presentation.html?task=7&module=4",
+      "lesson_route": "lesson.html?task=7&module=4",
+      "image": "assets/images/t7-business-resources.png",
+      "pptx": {
+        "path": "downloads/presentations/T07-M04-Forecast-and-monitor-business-resources.pptx",
+        "bytes": 2046220,
+        "sha256": "c7bb99fe16d1fb8a0a7607d3bef2e21f785f66f27db4d4ba413835a3bf4ef669"
+      },
+      "slides": 8,
+      "editable": true,
+      "presenter_notes": "8_OF_8_WITH_SOURCE_BLOCKS",
+      "sequence": [
+        "purpose",
+        "learning map",
+        "idea 1",
+        "idea 2",
+        "idea 3 and example",
+        "retrieval",
+        "construct evidence",
+        "exit decision"
+      ]
+    }
+  ]
+}
