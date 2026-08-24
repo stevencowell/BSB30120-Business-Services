@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "build_id": "bsb30120-supplementary-2026-08-25-v2",
+  "result": "PASS_LIVE_VERIFIED",
+  "verified_at": "2026-08-24T20:27:35.946Z",
+  "accepted_payload_sha256": "4ca190081ba6218d0ebee99048a0afbc8019df997e6cdfe3cb6d658a23634faa",
+  "release_state": {
+    "local_preparation": "complete",
+    "repository": "stevencowell/BSB30120-Business-Services",
+    "repository_url": "https://github.com/stevencowell/BSB30120-Business-Services",
+    "branch": "main",
+    "pages_source": "main:/",
+    "live_url": "https://stevencowell.github.io/BSB30120-Business-Services/",
+    "release_content_commit": "2c0f6aca8e27ed2cdd4b86090d6b44642e36ee96",
+    "committed": true,
+    "pushed": true,
+    "deployed": true,
+    "classroom_posted": false,
+    "live_verified": true,
+    "live_verified_at": "2026-08-24T20:27:35.946Z",
+    "public_release_authority": true,
+    "public_release_authority_date": "2026-08-25",
+    "authority_source": "Steve's explicit instruction in this task",
+    "state": "LIVE_VERIFIED"
+  },
+  "live_qa": {
+    "payloadFilesExpected": 103,
+    "payloadFilesHttpChecked": 102,
+    "payloadByteFailures": 0,
+    "routeCasesExpected": 148,
+    "routeCasesChecked": 148,
+    "routeFailures": 0,
+    "consoleErrors": 0,
+    "failedResponses": 0,
+    "presentationLibrary": "30_WEB_30_PPTX",
+    "videoLibrary": "29_MATCHED_1_GAP",
+    "noRemoteVideoBeforeClick": true,
+    "privacyEnhancedIframe": true,
+    "pptxManifestCount": 30
+  },
+  "boundary": "Course site only. No Classroom post, controlled-file republishing or learner-data migration was performed."
+}

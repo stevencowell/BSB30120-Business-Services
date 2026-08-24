@@ -25,18 +25,21 @@
   "release_state": {
     "local_preparation": "complete",
     "repository": "stevencowell/BSB30120-Business-Services",
+    "repository_url": "https://github.com/stevencowell/BSB30120-Business-Services",
     "branch": "main",
     "pages_source": "main:/",
     "live_url": "https://stevencowell.github.io/BSB30120-Business-Services/",
-    "committed": false,
-    "pushed": false,
-    "deployed": false,
+    "release_content_commit": "2c0f6aca8e27ed2cdd4b86090d6b44642e36ee96",
+    "committed": true,
+    "pushed": true,
+    "deployed": true,
     "classroom_posted": false,
-    "live_verified": false,
+    "live_verified": true,
+    "live_verified_at": "2026-08-24T20:27:35.946Z",
     "public_release_authority": true,
     "public_release_authority_date": "2026-08-25",
     "authority_source": "Steve's explicit instruction in this task",
-    "state": "NETWORK_ALIGNED_ACCEPTANCE_CANDIDATE"
+    "state": "LIVE_VERIFIED"
   },
   "network_alignment_upgraded_at": "2026-08-24T19:43:58.858Z"
 }
